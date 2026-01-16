@@ -14,6 +14,7 @@ When working with any of these APIs/services, ALWAYS read the corresponding CLAU
 | Privacy Cash, private transactions, privacy layer | Privacy Cash Agent | `agents/privacy-cash/CLAUDE.md` |
 | Jupiter, token swaps, DEX aggregator | Jupiter Agent | `agents/jupiter/CLAUDE.md` |
 | DFlow, imperative/declarative swaps, intents | DFlow Agent | `agents/dflow/CLAUDE.md` |
+| Raydium, AMM, liquidity pools, CLMM | Raydium Agent | `agents/raydium/CLAUDE.md` |
 | GitHub API, repos, issues, PRs | GitHub Agent | `agents/github/CLAUDE.md` (coming soon) |
 | Stripe, payments, subscriptions | Stripe Agent | `agents/stripe/CLAUDE.md` (coming soon) |
 
@@ -54,6 +55,12 @@ When working with any of these APIs/services, ALWAYS read the corresponding CLAU
 2. Use the MCP tools if available (`dflow_get_quote`, `dflow_submit_intent`, etc.)
 3. Reference `agents/dflow/examples/` for working code
 4. Check `agents/dflow/errors.md` for error handling
+
+### If user asks about Raydium or AMM pools:
+1. Read `agents/raydium/CLAUDE.md` for complete API knowledge
+2. Use the MCP tools if available (`raydium_swap_quote_in`, `raydium_get_pools`, etc.)
+3. Reference `agents/raydium/examples/` for working code
+4. Check `agents/raydium/errors.md` for error handling
 
 ### If user wants to build something with a specialist API:
 1. First identify which specialist applies
@@ -132,6 +139,22 @@ When the MCP server is connected, these tools are available:
 - `dflow_get_tokens` - Get supported tokens
 - `dflow_get_venues` - Get available DEXes
 - `dflow_health_check` - Check API health
+
+**Raydium (14 tools):**
+- `raydium_swap_quote_in` - Get quote for exact input
+- `raydium_swap_quote_out` - Get quote for exact output
+- `raydium_swap_transaction` - Build swap transaction
+- `raydium_get_priority_fee` - Get recommended priority fee
+- `raydium_get_pools` - List all pools
+- `raydium_get_pool_by_id` - Get pool details
+- `raydium_get_pool_by_mints` - Find pool by token pair
+- `raydium_get_clmm_pools` - Get CLMM pools
+- `raydium_get_amm_pools` - Get AMM v4 pools
+- `raydium_get_cpmm_pools` - Get CPMM pools
+- `raydium_get_token_list` - Get all tokens
+- `raydium_get_token_info` - Get token metadata
+- `raydium_get_token_price` - Get token prices
+- `raydium_health_check` - Check API health
 
 ## Key Rules
 

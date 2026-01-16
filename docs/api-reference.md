@@ -366,3 +366,43 @@ Solana DEX aggregator with imperative and declarative (intent-based) swaps.
 | Tool | Description |
 |------|-------------|
 | `dflow_health_check` | Check API health |
+
+---
+
+## Raydium Agent
+
+Solana's leading AMM and liquidity protocol.
+
+### Trade/Swap
+
+| Tool | Description |
+|------|-------------|
+| `raydium_swap_quote_in` | Get quote for exact input |
+| `raydium_swap_quote_out` | Get quote for exact output |
+| `raydium_swap_transaction` | Build swap transaction |
+| `raydium_get_priority_fee` | Get recommended priority fee |
+
+### Pools
+
+| Tool | Description |
+|------|-------------|
+| `raydium_get_pools` | List all pools |
+| `raydium_get_pool_by_id` | Get pool details |
+| `raydium_get_pool_by_mints` | Find pool by token pair |
+| `raydium_get_clmm_pools` | Get CLMM pools |
+| `raydium_get_amm_pools` | Get AMM v4 pools |
+| `raydium_get_cpmm_pools` | Get CPMM pools |
+
+### Tokens
+
+| Tool | Description |
+|------|-------------|
+| `raydium_get_token_list` | Get all tokens |
+| `raydium_get_token_info` | Get token metadata |
+| `raydium_get_token_price` | Get token prices |
+
+### Utility
+
+| Tool | Description |
+|------|-------------|
+| `raydium_health_check` | Check API health |

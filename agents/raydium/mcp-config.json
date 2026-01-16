@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "raydium": {
+      "command": "npx",
+      "args": ["tsx", "agents/raydium/mcp-server/src/index.ts"],
+      "env": {
+        "RAYDIUM_USE_DEVNET": "false"
+      }
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "solscan": {
+      "command": "npx",
+      "args": ["tsx", "agents/solscan/mcp-server/src/index.ts"],
+      "env": {
+        "SOLSCAN_API_KEY": "${SOLSCAN_API_KEY}"
+      }
+    }
+  }
+}

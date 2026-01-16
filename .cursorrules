@@ -9,7 +9,7 @@ When working with any of these APIs/services, ALWAYS read the corresponding CLAU
 | Topic | Specialist | Context File |
 |-------|------------|--------------|
 | Polymarket, prediction markets, trading | Polymarket Agent | `agents/polymarket/CLAUDE.md` |
-| Solscan, Solana blockchain, tokens | Solscan Agent | `agents/solscan/CLAUDE.md` (coming soon) |
+| Solscan, Solana blockchain, tokens, wallets | Solscan Agent | `agents/solscan/CLAUDE.md` |
 | GitHub API, repos, issues, PRs | GitHub Agent | `agents/github/CLAUDE.md` (coming soon) |
 | Stripe, payments, subscriptions | Stripe Agent | `agents/stripe/CLAUDE.md` (coming soon) |
 
@@ -39,6 +39,16 @@ When the MCP server is connected, these tools are available:
 - `polymarket_create_order` - Place an order (auth required)
 - `polymarket_get_positions` - Get wallet positions
 - ... and 44 more
+
+**Solscan (50+ tools):**
+- `solscan_account_portfolio` - Get wallet portfolio
+- `solscan_account_transfer` - Get transfer history
+- `solscan_account_defi_activities` - Get DeFi activities
+- `solscan_token_meta` - Get token metadata
+- `solscan_token_price` - Get token price
+- `solscan_token_trending` - Get trending tokens
+- `solscan_transaction_decoded` - Get decoded transaction
+- ... and 43 more
 
 ## Key Rules
 

@@ -1,0 +1,40 @@
+{
+  "name": "@agent-specialists/solscan-mcp",
+  "version": "1.0.0",
+  "description": "Production-grade MCP Server for Solscan API - Solana blockchain explorer",
+  "main": "dist/index.js",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts",
+    "test": "vitest",
+    "lint": "eslint src/",
+    "typecheck": "tsc --noEmit"
+  },
+  "bin": {
+    "solscan-mcp": "./dist/index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "zod": "^3.22.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.3.0",
+    "vitest": "^1.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "solscan",
+    "solana",
+    "blockchain",
+    "mcp",
+    "model-context-protocol",
+    "ai-agent"
+  ],
+  "license": "MIT"
+}

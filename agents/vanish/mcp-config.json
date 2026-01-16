@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "vanish": {
+      "command": "npx",
+      "args": ["tsx", "agents/vanish/mcp-server/src/index.ts"],
+      "env": {
+        "VANISH_API_KEY": "${VANISH_API_KEY}"
+      }
+    }
+  }
+}

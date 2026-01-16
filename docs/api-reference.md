@@ -406,3 +406,161 @@ Solana's leading AMM and liquidity protocol.
 | Tool | Description |
 |------|-------------|
 | `raydium_health_check` | Check API health |
+
+---
+
+## Moonshot Agent
+
+Solana bonding curve token launchpad (formerly Moonit).
+
+### Token Info
+
+| Tool | Description |
+|------|-------------|
+| `moonshot_get_token` | Get token info and curve position |
+| `moonshot_get_price` | Get current price and market cap |
+| `moonshot_get_curve_position` | Get position on bonding curve |
+
+### Trading
+
+| Tool | Description |
+|------|-------------|
+| `moonshot_get_quote` | Get quote for buy/sell |
+| `moonshot_buy` | Buy tokens on curve |
+| `moonshot_sell` | Sell tokens on curve |
+
+### Minting
+
+| Tool | Description |
+|------|-------------|
+| `moonshot_prepare_mint` | Prepare mint transaction |
+| `moonshot_submit_mint` | Submit mint transaction |
+
+### Utility
+
+| Tool | Description |
+|------|-------------|
+| `moonshot_calculate_collateral` | Calculate SOL needed |
+| `moonshot_health_check` | Check API health |
+
+---
+
+## Meteora Agent
+
+Dynamic Liquidity Market Maker (DLMM) on Solana.
+
+### Protocol
+
+| Tool | Description |
+|------|-------------|
+| `meteora_get_protocol_metrics` | Get protocol-wide metrics |
+
+### Pairs
+
+| Tool | Description |
+|------|-------------|
+| `meteora_get_all_pairs` | Get all DLMM pairs |
+| `meteora_get_pairs_by_group` | Get pairs by category |
+| `meteora_get_pair` | Get specific pair details |
+
+### Analytics
+
+| Tool | Description |
+|------|-------------|
+| `meteora_get_pair_fee_history` | Get fee history |
+| `meteora_get_pair_volume` | Get volume history |
+| `meteora_get_pair_tvl` | Get TVL history |
+| `meteora_get_swap_history` | Get swap history |
+
+### Positions
+
+| Tool | Description |
+|------|-------------|
+| `meteora_get_position` | Get position details |
+| `meteora_get_position_fees` | Get claimable fees |
+| `meteora_get_position_rewards` | Get claimable rewards |
+| `meteora_get_wallet_earnings` | Get wallet earnings |
+
+### Utility
+
+| Tool | Description |
+|------|-------------|
+| `meteora_health_check` | Check API health |
+
+---
+
+## Vanish Agent
+
+Privacy/stealth trading on Solana.
+
+### Deposits
+
+| Tool | Description |
+|------|-------------|
+| `vanish_get_deposit_address` | Get deposit address |
+| `vanish_commit_deposit` | Commit deposit |
+
+### Trading
+
+| Tool | Description |
+|------|-------------|
+| `vanish_get_one_time_wallet` | Get one-time wallet |
+| `vanish_create_trade` | Create shielded trade |
+| `vanish_commit_trade` | Commit trade |
+
+### Withdrawals
+
+| Tool | Description |
+|------|-------------|
+| `vanish_create_withdrawal` | Create withdrawal |
+| `vanish_commit_withdrawal` | Commit withdrawal |
+
+### Account
+
+| Tool | Description |
+|------|-------------|
+| `vanish_get_balances` | Get shielded balances |
+| `vanish_get_positions` | Get token positions |
+| `vanish_get_trade_history` | Get trade history |
+
+### Utility
+
+| Tool | Description |
+|------|-------------|
+| `vanish_health_check` | Check API health |
+
+---
+
+## Sol Incinerator Agent
+
+Solana wallet cleanup tool - burn tokens, close accounts, reclaim SOL.
+
+### Burning
+
+| Tool | Description |
+|------|-------------|
+| `incinerator_burn` | Burn token or NFT |
+| `incinerator_burn_preview` | Preview burn operation |
+| `incinerator_burn_instructions` | Get burn instructions |
+
+### Closing
+
+| Tool | Description |
+|------|-------------|
+| `incinerator_close` | Close empty account |
+| `incinerator_close_instructions` | Get close instructions |
+
+### Batch Operations
+
+| Tool | Description |
+|------|-------------|
+| `incinerator_batch_close_all` | Close all empty accounts |
+| `incinerator_batch_close_all_preview` | Preview batch close |
+| `incinerator_batch_close_all_instructions` | Get batch instructions |
+
+### Utility
+
+| Tool | Description |
+|------|-------------|
+| `incinerator_status` | Check API status |
+| `incinerator_health_check` | Check API health |

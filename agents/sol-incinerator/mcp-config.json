@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "sol-incinerator": {
+      "command": "npx",
+      "args": ["tsx", "agents/sol-incinerator/mcp-server/src/index.ts"],
+      "env": {
+        "INCINERATOR_API_KEY": "${INCINERATOR_API_KEY}"
+      }
+    }
+  }
+}

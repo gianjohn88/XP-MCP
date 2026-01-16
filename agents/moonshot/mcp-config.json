@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "moonshot": {
+      "command": "npx",
+      "args": ["tsx", "agents/moonshot/mcp-server/src/index.ts"],
+      "env": {
+        "SOLANA_RPC_URL": "https://api.mainnet-beta.solana.com",
+        "MOONSHOT_ENVIRONMENT": "mainnet"
+      }
+    }
+  }
+}

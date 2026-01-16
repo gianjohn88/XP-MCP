@@ -15,6 +15,10 @@ When working with any of these APIs/services, ALWAYS read the corresponding CLAU
 | Jupiter, token swaps, DEX aggregator | Jupiter Agent | `agents/jupiter/CLAUDE.md` |
 | DFlow, imperative/declarative swaps, intents | DFlow Agent | `agents/dflow/CLAUDE.md` |
 | Raydium, AMM, liquidity pools, CLMM | Raydium Agent | `agents/raydium/CLAUDE.md` |
+| Moonshot, bonding curves, token launchpad | Moonshot Agent | `agents/moonshot/CLAUDE.md` |
+| Meteora, DLMM, concentrated liquidity | Meteora Agent | `agents/meteora/CLAUDE.md` |
+| Vanish, privacy trading, stealth swaps | Vanish Agent | `agents/vanish/CLAUDE.md` |
+| Sol Incinerator, burn tokens, reclaim SOL | Sol Incinerator Agent | `agents/sol-incinerator/CLAUDE.md` |
 | GitHub API, repos, issues, PRs | GitHub Agent | `agents/github/CLAUDE.md` (coming soon) |
 | Stripe, payments, subscriptions | Stripe Agent | `agents/stripe/CLAUDE.md` (coming soon) |
 
@@ -61,6 +65,30 @@ When working with any of these APIs/services, ALWAYS read the corresponding CLAU
 2. Use the MCP tools if available (`raydium_swap_quote_in`, `raydium_get_pools`, etc.)
 3. Reference `agents/raydium/examples/` for working code
 4. Check `agents/raydium/errors.md` for error handling
+
+### If user asks about Moonshot or bonding curves:
+1. Read `agents/moonshot/CLAUDE.md` for complete API knowledge
+2. Use the MCP tools if available (`moonshot_get_token`, `moonshot_buy`, etc.)
+3. Reference `agents/moonshot/examples/` for working code
+4. Check `agents/moonshot/errors.md` for error handling
+
+### If user asks about Meteora or DLMM:
+1. Read `agents/meteora/CLAUDE.md` for complete API knowledge
+2. Use the MCP tools if available (`meteora_get_all_pairs`, `meteora_get_position`, etc.)
+3. Reference `agents/meteora/examples/` for working code
+4. Check `agents/meteora/errors.md` for error handling
+
+### If user asks about Vanish or privacy trading:
+1. Read `agents/vanish/CLAUDE.md` for complete API knowledge
+2. Use the MCP tools if available (`vanish_create_trade`, `vanish_get_balances`, etc.)
+3. Reference `agents/vanish/examples/` for working code
+4. Check `agents/vanish/errors.md` for error handling
+
+### If user asks about Sol Incinerator or burning tokens:
+1. Read `agents/sol-incinerator/CLAUDE.md` for complete API knowledge
+2. Use the MCP tools if available (`incinerator_burn`, `incinerator_batch_close_all`, etc.)
+3. Reference `agents/sol-incinerator/examples/` for working code
+4. Check `agents/sol-incinerator/errors.md` for error handling
 
 ### If user wants to build something with a specialist API:
 1. First identify which specialist applies
@@ -155,6 +183,58 @@ When the MCP server is connected, these tools are available:
 - `raydium_get_token_info` - Get token metadata
 - `raydium_get_token_price` - Get token prices
 - `raydium_health_check` - Check API health
+
+**Moonshot (10 tools):**
+- `moonshot_get_token` - Get token info and curve position
+- `moonshot_get_price` - Get current price and market cap
+- `moonshot_get_curve_position` - Get position on bonding curve
+- `moonshot_get_quote` - Get quote for buy/sell
+- `moonshot_buy` - Buy tokens on curve
+- `moonshot_sell` - Sell tokens on curve
+- `moonshot_prepare_mint` - Prepare mint transaction
+- `moonshot_submit_mint` - Submit mint transaction
+- `moonshot_calculate_collateral` - Calculate SOL needed
+- `moonshot_health_check` - Check API health
+
+**Meteora (13 tools):**
+- `meteora_get_protocol_metrics` - Get protocol-wide metrics
+- `meteora_get_all_pairs` - Get all DLMM pairs
+- `meteora_get_pairs_by_group` - Get pairs by category
+- `meteora_get_pair` - Get specific pair details
+- `meteora_get_pair_fee_history` - Get fee history
+- `meteora_get_pair_volume` - Get volume history
+- `meteora_get_pair_tvl` - Get TVL history
+- `meteora_get_swap_history` - Get swap history
+- `meteora_get_position` - Get position details
+- `meteora_get_position_fees` - Get claimable fees
+- `meteora_get_position_rewards` - Get claimable rewards
+- `meteora_get_wallet_earnings` - Get wallet earnings
+- `meteora_health_check` - Check API health
+
+**Vanish (11 tools):**
+- `vanish_get_deposit_address` - Get deposit address
+- `vanish_commit_deposit` - Commit deposit
+- `vanish_get_one_time_wallet` - Get one-time wallet
+- `vanish_create_trade` - Create shielded trade
+- `vanish_commit_trade` - Commit trade
+- `vanish_create_withdrawal` - Create withdrawal
+- `vanish_commit_withdrawal` - Commit withdrawal
+- `vanish_get_balances` - Get shielded balances
+- `vanish_get_positions` - Get token positions
+- `vanish_get_trade_history` - Get trade history
+- `vanish_health_check` - Check API health
+
+**Sol Incinerator (10 tools):**
+- `incinerator_status` - Check API status
+- `incinerator_burn` - Burn token or NFT
+- `incinerator_burn_preview` - Preview burn operation
+- `incinerator_burn_instructions` - Get burn instructions
+- `incinerator_close` - Close empty account
+- `incinerator_close_instructions` - Get close instructions
+- `incinerator_batch_close_all` - Close all empty accounts
+- `incinerator_batch_close_all_preview` - Preview batch close
+- `incinerator_batch_close_all_instructions` - Get batch instructions
+- `incinerator_health_check` - Check API health
 
 ## Key Rules
 

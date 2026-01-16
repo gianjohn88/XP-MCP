@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "meteora": {
+      "command": "npx",
+      "args": ["tsx", "agents/meteora/mcp-server/src/index.ts"]
+    }
+  }
+}

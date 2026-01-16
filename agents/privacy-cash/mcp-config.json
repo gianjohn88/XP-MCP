@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "privacy-cash": {
+      "command": "npx",
+      "args": ["tsx", "agents/privacy-cash/mcp-server/src/index.ts"],
+      "env": {
+        "SOLANA_PRIVATE_KEY": "${SOLANA_PRIVATE_KEY}",
+        "SOLANA_RPC_URL": "${SOLANA_RPC_URL}",
+        "SOLANA_NETWORK": "${SOLANA_NETWORK}"
+      }
+    }
+  }
+}

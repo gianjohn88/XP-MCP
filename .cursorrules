@@ -11,6 +11,7 @@ When working with any of these APIs/services, ALWAYS read the corresponding CLAU
 | Polymarket, prediction markets, trading | Polymarket Agent | `agents/polymarket/CLAUDE.md` |
 | Solscan, Solana blockchain, tokens, wallets | Solscan Agent | `agents/solscan/CLAUDE.md` |
 | Helius, Solana NFTs, DAS, enhanced transactions | Helius Agent | `agents/helius/CLAUDE.md` |
+| Privacy Cash, private transactions, privacy layer | Privacy Cash Agent | `agents/privacy-cash/CLAUDE.md` |
 | GitHub API, repos, issues, PRs | GitHub Agent | `agents/github/CLAUDE.md` (coming soon) |
 | Stripe, payments, subscriptions | Stripe Agent | `agents/stripe/CLAUDE.md` (coming soon) |
 
@@ -33,6 +34,12 @@ When working with any of these APIs/services, ALWAYS read the corresponding CLAU
 2. Use the MCP tools if available (`helius_get_assets_by_owner`, etc.)
 3. Reference `agents/helius/examples/` for working code
 4. Check `agents/helius/errors.md` for error handling
+
+### If user asks about Privacy Cash:
+1. Read `agents/privacy-cash/CLAUDE.md` for complete API knowledge
+2. Use the MCP tools if available (`privacy_cash_deposit_sol`, etc.)
+3. Reference `agents/privacy-cash/examples/` for working code
+4. Check `agents/privacy-cash/errors.md` for error handling
 
 ### If user wants to build something with a specialist API:
 1. First identify which specialist applies
@@ -74,6 +81,18 @@ When the MCP server is connected, these tools are available:
 - `helius_create_webhook` - Create event subscription
 - `helius_get_priority_fee_estimate` - Get priority fees
 - ... and 22 more
+
+**Privacy Cash (10 tools):**
+- `privacy_cash_deposit_sol` - Deposit SOL to privacy layer
+- `privacy_cash_withdraw_sol` - Withdraw SOL privately
+- `privacy_cash_get_private_balance_sol` - Get private SOL balance
+- `privacy_cash_deposit_spl` - Deposit SPL tokens (USDC, USDT)
+- `privacy_cash_withdraw_spl` - Withdraw SPL tokens
+- `privacy_cash_get_private_balance_spl` - Get private token balance
+- `privacy_cash_get_supported_tokens` - List supported tokens
+- `privacy_cash_get_relayer_status` - Check relayer status
+- `privacy_cash_estimate_fees` - Estimate transaction fees
+- `privacy_cash_health_check` - Check service health
 
 ## Key Rules
 

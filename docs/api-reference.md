@@ -262,3 +262,34 @@ All tools return JSON with this structure:
 | `helius_get_names` | Get domain names for address |
 | `helius_get_balances` | Get SOL and token balances |
 | `helius_health_check` | Check API health |
+
+---
+
+## Privacy Cash Agent
+
+Privacy layer for Solana - private SOL and SPL token transactions.
+
+### SOL Operations
+
+| Tool | Description |
+|------|-------------|
+| `privacy_cash_deposit_sol` | Deposit SOL to privacy layer |
+| `privacy_cash_withdraw_sol` | Withdraw SOL privately |
+| `privacy_cash_get_private_balance_sol` | Get private SOL balance |
+
+### SPL Token Operations
+
+| Tool | Description |
+|------|-------------|
+| `privacy_cash_deposit_spl` | Deposit USDC/USDT |
+| `privacy_cash_withdraw_spl` | Withdraw USDC/USDT |
+| `privacy_cash_get_private_balance_spl` | Get private token balance |
+
+### Utility
+
+| Tool | Description |
+|------|-------------|
+| `privacy_cash_get_supported_tokens` | List supported tokens |
+| `privacy_cash_get_relayer_status` | Check relayer status |
+| `privacy_cash_estimate_fees` | Estimate fees |
+| `privacy_cash_health_check` | Check service health |

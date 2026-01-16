@@ -1,0 +1,10 @@
+{
+  "$schema": "https://raw.githubusercontent.com/anthropics/anthropic-cookbook/main/misc/mcp/schema.json",
+  "mcpServers": {
+    "polymarket": {
+      "command": "npx",
+      "args": ["tsx", "agents/polymarket/mcp-server/src/index.ts"],
+      "env": {}
+    }
+  }
+}

@@ -1,0 +1,49 @@
+# Agent Specialists Project
+
+This project contains specialized AI agents for specific APIs. Each agent has deep knowledge of its domain and prevents hallucinations.
+
+## Available Specialists
+
+When working with any of these APIs/services, ALWAYS read the corresponding CLAUDE.md file first:
+
+| Topic | Specialist | Context File |
+|-------|------------|--------------|
+| Polymarket, prediction markets, trading | Polymarket Agent | `agents/polymarket/CLAUDE.md` |
+| Solscan, Solana blockchain, tokens | Solscan Agent | `agents/solscan/CLAUDE.md` (coming soon) |
+| GitHub API, repos, issues, PRs | GitHub Agent | `agents/github/CLAUDE.md` (coming soon) |
+| Stripe, payments, subscriptions | Stripe Agent | `agents/stripe/CLAUDE.md` (coming soon) |
+
+## How to Use
+
+### If user asks about Polymarket:
+1. Read `agents/polymarket/CLAUDE.md` for complete API knowledge
+2. Use the MCP tools if available (`polymarket_get_markets`, etc.)
+3. Reference `agents/polymarket/examples/` for working code
+4. Check `agents/polymarket/errors.md` for error handling
+
+### If user wants to build something with a specialist API:
+1. First identify which specialist applies
+2. Read that specialist's CLAUDE.md
+3. Use the documented endpoints, schemas, and patterns
+4. DO NOT hallucinate - only use what's documented
+
+## MCP Tools Available
+
+When the MCP server is connected, these tools are available:
+
+**Polymarket (50+ tools):**
+- `polymarket_get_markets` - List/search markets
+- `polymarket_get_market` - Get market details
+- `polymarket_get_orderbook` - Get orderbook for token
+- `polymarket_get_price` - Get execution price
+- `polymarket_create_order` - Place an order (auth required)
+- `polymarket_get_positions` - Get wallet positions
+- ... and 44 more
+
+## Key Rules
+
+1. **Never hallucinate API endpoints** - only use documented ones
+2. **Always get token IDs from market data** - never hardcode
+3. **Check authentication requirements** before suggesting code
+4. **Use the MCP tools** when available instead of raw fetch
+5. **Reference the examples** for working patterns

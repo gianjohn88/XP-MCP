@@ -1,0 +1,26 @@
+{
+  "name": "agent-specialists",
+  "version": "1.0.0",
+  "description": "Library of specialized AI agents with deep API knowledge and MCP integration",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Run tests for individual agents\"",
+    "new-agent": "node scripts/create-agent.js"
+  },
+  "keywords": [
+    "ai",
+    "agents",
+    "mcp",
+    "model-context-protocol",
+    "api",
+    "specialists"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.3.0"
+  }
+}

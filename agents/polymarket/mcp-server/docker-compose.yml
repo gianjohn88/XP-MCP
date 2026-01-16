@@ -1,0 +1,48 @@
+# Docker Compose for Polymarket MCP Server
+# Use for local development and testing
+
+version: '3.8'
+
+services:
+  polymarket-mcp:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: polymarket-mcp
+    restart: unless-stopped
+    environment:
+      - NODE_ENV=production
+      - LOG_LEVEL=info
+      - CACHE_TTL=60000
+      - CACHE_MAX_SIZE=1000
+      - RATE_LIMIT_MAX=100
+      - RATE_LIMIT_WINDOW=60000
+      # API Configuration
+      - POLYMARKET_GAMMA_URL=https://gamma-api.polymarket.com
+      - POLYMARKET_CLOB_URL=https://clob.polymarket.com
+      - POLYMARKET_DATA_URL=https://data-api.polymarket.com
+      - POLYMARKET_WS_URL=wss://ws-subscriptions-clob.polymarket.com/ws
+      # Authentication (set these for trading)
+      # - POLYMARKET_API_KEY=your-api-key
+      # - POLYMARKET_API_SECRET=your-api-secret
+      # - POLYMARKET_PASSPHRASE=your-passphrase
+    # For stdio transport, we don't expose ports
+    # The MCP client connects via stdin/stdout
+    stdin_open: true
+    tty: true
+
+  # Redis cache (optional, for distributed caching)
+  redis:
+    image: redis:7-alpine
+    container_name: polymarket-redis
+    restart: unless-stopped
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis-data:/data
+    command: redis-server --appendonly yes
+    profiles:
+      - with-redis
+
+volumes:
+  redis-data:

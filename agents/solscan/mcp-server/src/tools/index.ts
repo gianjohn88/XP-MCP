@@ -823,4 +823,210 @@ export const TOOLS = [
       properties: {},
     },
   },
+
+  // ========== Public API (No Auth Required) ==========
+  // These tools use the free public API: https://public-api.solscan.io
+  // Rate limit: 150 requests / 30 seconds, 100k requests / day
+  {
+    name: "solscan_public_block_last",
+    description: "[PUBLIC API - No auth] Get last N blocks from Solana.",
+    inputSchema: {
+      type: "object",
+      properties: {
+        limit: {
+          type: "number",
+          description: "Number of blocks to return (default: 10)",
+        },
+      },
+    },
+  },
+  {
+    name: "solscan_public_block_detail",
+    description: "[PUBLIC API - No auth] Get block details by slot number.",
+    inputSchema: {
+      type: "object",
+      properties: {
+        block: {
+          type: "number",
+          description: "Block slot number",
+        },
+      },
+      required: ["block"],
+    },
+  },
+  {
+    name: "solscan_public_transaction_last",
+    description: "[PUBLIC API - No auth] Get last N transactions.",
+    inputSchema: {
+      type: "object",
+      properties: {
+        limit: {
+          type: "number",
+          description: "Number of transactions to return (default: 10)",
+        },
+      },
+    },
+  },
+  {
+    name: "solscan_public_transaction_detail",
+    description: "[PUBLIC API - No auth] Get transaction details by signature.",
+    inputSchema: {
+      type: "object",
+      properties: {
+        signature: {
+          type: "string",
+          description: "Transaction signature",
+        },
+      },
+      required: ["signature"],
+    },
+  },
+  {
+    name: "solscan_public_account_info",
+    description: "[PUBLIC API - No auth] Get basic account information.",
+    inputSchema: {
+      type: "object",
+      properties: {
+        account: {
+          type: "string",
+          description: "Account address",
+        },
+      },
+      required: ["account"],
+    },
+  },
+  {
+    name: "solscan_public_account_tokens",
+    description: "[PUBLIC API - No auth] Get token accounts for a wallet.",
+    inputSchema: {
+      type: "object",
+      properties: {
+        account: {
+          type: "string",
+          description: "Wallet address",
+        },
+      },
+      required: ["account"],
+    },
+  },
+  {
+    name: "solscan_public_account_transactions",
+    description: "[PUBLIC API - No auth] Get transactions for an account.",
+    inputSchema: {
+      type: "object",
+      properties: {
+        account: {
+          type: "string",
+          description: "Account address",
+        },
+        limit: {
+          type: "number",
+          description: "Number of transactions to return",
+        },
+      },
+      required: ["account"],
+    },
+  },
+  {
+    name: "solscan_public_account_spl_transfers",
+    description: "[PUBLIC API - No auth] Get SPL token transfers for an account.",
+    inputSchema: {
+      type: "object",
+      properties: {
+        account: {
+          type: "string",
+          description: "Account address",
+        },
+        limit: {
+          type: "number",
+          description: "Number of transfers to return",
+        },
+        offset: {
+          type: "number",
+          description: "Offset for pagination",
+        },
+      },
+      required: ["account"],
+    },
+  },
+  {
+    name: "solscan_public_account_sol_transfers",
+    description: "[PUBLIC API - No auth] Get SOL transfers for an account.",
+    inputSchema: {
+      type: "object",
+      properties: {
+        account: {
+          type: "string",
+          description: "Account address",
+        },
+        limit: {
+          type: "number",
+          description: "Number of transfers to return",
+        },
+        offset: {
+          type: "number",
+          description: "Offset for pagination",
+        },
+      },
+      required: ["account"],
+    },
+  },
+  {
+    name: "solscan_public_token_holders",
+    description: "[PUBLIC API - No auth] Get token holders.",
+    inputSchema: {
+      type: "object",
+      properties: {
+        tokenAddress: {
+          type: "string",
+          description: "Token mint address",
+        },
+        limit: {
+          type: "number",
+          description: "Number of holders to return",
+        },
+        offset: {
+          type: "number",
+          description: "Offset for pagination",
+        },
+      },
+      required: ["tokenAddress"],
+    },
+  },
+  {
+    name: "solscan_public_token_meta",
+    description: "[PUBLIC API - No auth] Get token metadata.",
+    inputSchema: {
+      type: "object",
+      properties: {
+        tokenAddress: {
+          type: "string",
+          description: "Token mint address",
+        },
+      },
+      required: ["tokenAddress"],
+    },
+  },
+  {
+    name: "solscan_public_market_token",
+    description: "[PUBLIC API - No auth] Get market info for a token.",
+    inputSchema: {
+      type: "object",
+      properties: {
+        tokenAddress: {
+          type: "string",
+          description: "Token mint address",
+        },
+      },
+      required: ["tokenAddress"],
+    },
+  },
+  {
+    name: "solscan_public_chain_info",
+    description: "[PUBLIC API - No auth] Get Solana chain statistics.",
+    inputSchema: {
+      type: "object",
+      properties: {},
+    },
+  },
 ];

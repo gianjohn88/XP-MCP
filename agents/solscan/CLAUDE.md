@@ -7,16 +7,24 @@
 ## 🎯 Your Capabilities
 
 ### API Overview
-| API | Purpose | Base URL | Auth |
-|-----|---------|----------|------|
-| **Pro API v2** | Full blockchain data access | `https://pro-api.solscan.io/v2.0` | API Key Required |
-| **Public API** | Basic chain info | `https://public-api.solscan.io` | No |
+| API | Purpose | Base URL | Auth | Rate Limit |
+|-----|---------|----------|------|------------|
+| **Pro API v2** | Full blockchain data (60+ endpoints) | `https://pro-api.solscan.io/v2.0` | API Key Required | Paid tiers |
+| **Public API** | Basic data (15 endpoints) | `https://public-api.solscan.io` | None | 150 req/30s, 100k/day |
 
 ### Authentication
+
+**Pro API (Recommended):**
 ```bash
 # Get API key from https://pro-api.solscan.io
 # Add to request header:
 token: YOUR_API_KEY
+```
+
+**Public API (No Auth Required):**
+```bash
+# No authentication needed
+# Just make requests directly to https://public-api.solscan.io
 ```
 
 ### MCP Tools Available (60+ Tools)
@@ -566,10 +574,89 @@ for (const token of trending.data) {
 
 ## 🔗 Official Resources
 
-- **API Docs**: https://pro-api.solscan.io/pro-api-docs/v2.0
+- **Pro API Docs**: https://pro-api.solscan.io/pro-api-docs/v2.0
+- **Public API Docs**: https://public-api.solscan.io/documentation
 - **Solscan Explorer**: https://solscan.io
 - **API Dashboard**: https://pro-api.solscan.io
 - **Status Page**: https://status.solscan.io
+
+---
+
+## 📡 Public API Reference (No Auth Required)
+
+The Public API is free but has limited endpoints. Use for basic queries or when no API key is available.
+
+**Base URL:** `https://public-api.solscan.io`
+**Rate Limit:** 150 requests / 30 seconds, 100k requests / day
+
+### Block Endpoints
+| Endpoint | Method | Description |
+|----------|--------|-------------|
+| `/block/last` | GET | Get last N blocks |
+| `/block/transactions` | GET | Get transactions in a block |
+| `/block/{block}` | GET | Get block details by slot |
+
+### Transaction Endpoints
+| Endpoint | Method | Description |
+|----------|--------|-------------|
+| `/transaction/last` | GET | Get last N transactions |
+| `/transaction/{signature}` | GET | Get transaction by signature |
+
+### Account Endpoints
+| Endpoint | Method | Description |
+|----------|--------|-------------|
+| `/account/tokens` | GET | Get token accounts for wallet |
+| `/account/transactions` | GET | Get transactions for account |
+| `/account/stakeAccounts` | GET | Get stake accounts |
+| `/account/splTransfers` | GET | Get SPL token transfers |
+| `/account/solTransfers` | GET | Get SOL transfers |
+| `/account/{account}` | GET | Get account info |
+
+### Token Endpoints
+| Endpoint | Method | Description |
+|----------|--------|-------------|
+| `/token/holders` | GET | Get token holders |
+| `/token/meta` | GET | Get token metadata |
+
+### Market Endpoints
+| Endpoint | Method | Description |
+|----------|--------|-------------|
+| `/market/token/{tokenAddress}` | GET | Get market info for token |
+
+### Chain Info
+| Endpoint | Method | Description |
+|----------|--------|-------------|
+| `/chaininfo` | GET | Get chain statistics |
+
+### Public API Examples
+```typescript
+// No API key needed!
+const BASE_URL = 'https://public-api.solscan.io';
+
+// Get last 10 blocks
+const blocks = await fetch(`${BASE_URL}/block/last?limit=10`);
+
+// Get account info
+const account = await fetch(`${BASE_URL}/account/${walletAddress}`);
+
+// Get token metadata
+const tokenMeta = await fetch(`${BASE_URL}/token/meta?tokenAddress=${mintAddress}`);
+
+// Get chain info
+const chainInfo = await fetch(`${BASE_URL}/chaininfo`);
+```
+
+### When to Use Public vs Pro API
+
+| Use Case | Recommended API |
+|----------|-----------------|
+| Quick lookups, no auth | Public API |
+| Production apps | Pro API |
+| DeFi activity tracking | Pro API only |
+| Portfolio aggregation | Pro API only |
+| NFT data | Pro API only |
+| Historical data export | Pro API only |
+| High volume requests | Pro API (higher limits) |
 
 ---
 

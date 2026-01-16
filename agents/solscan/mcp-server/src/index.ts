@@ -13,7 +13,7 @@ import {
   ListResourcesRequestSchema,
   ReadResourceRequestSchema,
 } from "@modelcontextprotocol/sdk/types.js";
-import { SolscanClient } from "./clients/index.js";
+import { SolscanClient, SolscanPublicClient } from "./clients/index.js";
 import { TOOLS } from "./tools/index.js";
 import { RESOURCES } from "./resources/index.js";
 
@@ -22,12 +22,14 @@ import { RESOURCES } from "./resources/index.js";
 const apiKey = process.env.SOLSCAN_API_KEY;
 
 if (!apiKey) {
-  console.error("Warning: SOLSCAN_API_KEY not set. Some endpoints may not work.");
+  console.error("Warning: SOLSCAN_API_KEY not set. Pro API endpoints will not work.");
+  console.error("Public API endpoints (solscan_public_*) are still available without auth.");
 }
 
-// ============ Initialize Client ============
+// ============ Initialize Clients ============
 
 const client = new SolscanClient(apiKey);
+const publicClient = new SolscanPublicClient();
 
 // ============ MCP Server ============
 
@@ -336,6 +338,57 @@ async function routeToolCall(
 
     case "solscan_health_check":
       return client.healthCheck();
+
+    // ========== Public API (No Auth Required) ==========
+    case "solscan_public_block_last":
+      return publicClient.getBlockLast(args.limit as number);
+
+    case "solscan_public_block_detail":
+      return publicClient.getBlockDetail(args.block as number);
+
+    case "solscan_public_transaction_last":
+      return publicClient.getTransactionLast(args.limit as number);
+
+    case "solscan_public_transaction_detail":
+      return publicClient.getTransactionDetail(args.signature as string);
+
+    case "solscan_public_account_info":
+      return publicClient.getAccountInfo(args.account as string);
+
+    case "solscan_public_account_tokens":
+      return publicClient.getAccountTokens(args.account as string);
+
+    case "solscan_public_account_transactions":
+      return publicClient.getAccountTransactions(args.account as string, {
+        limit: args.limit as number,
+      });
+
+    case "solscan_public_account_spl_transfers":
+      return publicClient.getAccountSplTransfers(args.account as string, {
+        limit: args.limit as number,
+        offset: args.offset as number,
+      });
+
+    case "solscan_public_account_sol_transfers":
+      return publicClient.getAccountSolTransfers(args.account as string, {
+        limit: args.limit as number,
+        offset: args.offset as number,
+      });
+
+    case "solscan_public_token_holders":
+      return publicClient.getTokenHolders(args.tokenAddress as string, {
+        limit: args.limit as number,
+        offset: args.offset as number,
+      });
+
+    case "solscan_public_token_meta":
+      return publicClient.getTokenMeta(args.tokenAddress as string);
+
+    case "solscan_public_market_token":
+      return publicClient.getMarketToken(args.tokenAddress as string);
+
+    case "solscan_public_chain_info":
+      return publicClient.getChainInfo();
 
     default:
       throw new Error(`Unknown tool: ${name}`);

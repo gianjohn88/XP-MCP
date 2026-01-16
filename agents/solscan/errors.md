@@ -200,8 +200,54 @@ interface ErrorResponse {
 }
 ```
 
+## Public API Specific Errors
+
+The Public API (`https://public-api.solscan.io`) has different rate limits and behaviors.
+
+### Rate Limits
+- **150 requests / 30 seconds**
+- **100,000 requests / day**
+
+### Common Public API Errors
+
+#### Rate Limited
+```json
+{
+  "error": "Too many requests"
+}
+```
+
+**Solution:** Wait 30 seconds before retrying. The public API has stricter limits than the Pro API.
+
+#### Endpoint Not Available
+Some endpoints are Pro API only:
+- `/account/portfolio` - Use Pro API
+- `/account/defi/activities` - Use Pro API
+- `/token/trending` - Use Pro API
+- `/nft/*` - Use Pro API
+
+**Solution:** Use `solscan_public_*` tools for basic queries, or get a Pro API key for advanced features.
+
+### Public vs Pro API Comparison
+
+| Feature | Public API | Pro API |
+|---------|------------|---------|
+| Auth Required | No | Yes |
+| Rate Limit | 150/30s | Plan-based |
+| Endpoints | ~15 | 60+ |
+| DeFi Activities | ❌ | ✅ |
+| Portfolio | ❌ | ✅ |
+| NFT Data | ❌ | ✅ |
+| Export | ❌ | ✅ |
+| Historical Data | Limited | Full |
+
+### Reference
+- [Public API Rust Wrapper](https://github.com/DerZwergGimli/solscan-api)
+- [Public API Docs](https://public-api.solscan.io/documentation)
+
 ## Getting Help
 
-1. Check [API Docs](https://pro-api.solscan.io/pro-api-docs/v2.0)
-2. Check [Status Page](https://status.solscan.io)
-3. Contact support via dashboard
+1. Check [Pro API Docs](https://pro-api.solscan.io/pro-api-docs/v2.0)
+2. Check [Public API Docs](https://public-api.solscan.io/documentation)
+3. Check [Status Page](https://status.solscan.io)
+4. Contact support via dashboard

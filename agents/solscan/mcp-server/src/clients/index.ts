@@ -1,2 +1,3 @@
 export * from "./base.js";
-export * from "./solscan.js";
+export { SolscanClient, SolscanPublicClient } from "./solscan.js";
+export type * from "./solscan.js";

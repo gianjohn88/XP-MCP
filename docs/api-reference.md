@@ -145,6 +145,26 @@ Quick reference for all available tools across agents.
 | `solscan_chain_info` | Get chain info |
 | `solscan_health_check` | Check API health |
 
+### Public API (No Auth Required)
+
+These tools use the free public API. Rate limit: 150 req/30s, 100k/day.
+
+| Tool | Description |
+|------|-------------|
+| `solscan_public_block_last` | Get last N blocks |
+| `solscan_public_block_detail` | Get block by slot |
+| `solscan_public_transaction_last` | Get last N transactions |
+| `solscan_public_transaction_detail` | Get transaction by signature |
+| `solscan_public_account_info` | Get account info |
+| `solscan_public_account_tokens` | Get token accounts |
+| `solscan_public_account_transactions` | Get account transactions |
+| `solscan_public_account_spl_transfers` | Get SPL transfers |
+| `solscan_public_account_sol_transfers` | Get SOL transfers |
+| `solscan_public_token_holders` | Get token holders |
+| `solscan_public_token_meta` | Get token metadata |
+| `solscan_public_market_token` | Get market info |
+| `solscan_public_chain_info` | Get chain stats |
+
 ---
 
 ## Common Parameters

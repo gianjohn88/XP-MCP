@@ -825,3 +825,188 @@ export class SolscanClient extends BaseClient {
     }
   }
 }
+
+// ============ Public API Client (No Auth Required) ============
+
+/**
+ * Solscan Public API Client
+ * 
+ * Free API with limited endpoints. No API key required.
+ * Base URL: https://public-api.solscan.io
+ * Rate Limit: 150 requests / 30 seconds, 100k requests / day
+ * 
+ * Reference: https://github.com/DerZwergGimli/solscan-api
+ */
+export class SolscanPublicClient extends BaseClient {
+  constructor() {
+    super({
+      baseUrl: "https://public-api.solscan.io",
+      timeout: 30000,
+    });
+  }
+
+  // Override request to not require API key
+  protected override async request<T>(options: {
+    method?: string;
+    path: string;
+    params?: Record<string, unknown>;
+    body?: unknown;
+  }): Promise<T> {
+    const { method = "GET", path, params, body } = options;
+    
+    const url = new URL(`${this.config.baseUrl}${path}`);
+    if (params) {
+      Object.entries(params).forEach(([key, value]) => {
+        if (value !== undefined && value !== null) {
+          url.searchParams.append(key, String(value));
+        }
+      });
+    }
+
+    const response = await fetch(url.toString(), {
+      method,
+      headers: {
+        "Content-Type": "application/json",
+      },
+      body: body ? JSON.stringify(body) : undefined,
+    });
+
+    if (!response.ok) {
+      throw new Error(`HTTP ${response.status}: ${response.statusText}`);
+    }
+
+    return response.json();
+  }
+
+  // ========== Block APIs ==========
+
+  async getBlockLast(limit = 10): Promise<unknown[]> {
+    return this.request({
+      path: "/block/last",
+      params: { limit },
+    });
+  }
+
+  async getBlockTransactions(
+    block: number,
+    params?: { offset?: number; limit?: number }
+  ): Promise<unknown[]> {
+    return this.request({
+      path: "/block/transactions",
+      params: { block, ...params },
+    });
+  }
+
+  async getBlockDetail(block: number): Promise<unknown> {
+    return this.request({
+      path: `/block/${block}`,
+    });
+  }
+
+  // ========== Transaction APIs ==========
+
+  async getTransactionLast(limit = 10): Promise<unknown[]> {
+    return this.request({
+      path: "/transaction/last",
+      params: { limit },
+    });
+  }
+
+  async getTransactionDetail(signature: string): Promise<unknown> {
+    return this.request({
+      path: `/transaction/${signature}`,
+    });
+  }
+
+  // ========== Account APIs ==========
+
+  async getAccountTokens(account: string): Promise<unknown[]> {
+    return this.request({
+      path: "/account/tokens",
+      params: { account },
+    });
+  }
+
+  async getAccountTransactions(
+    account: string,
+    params?: { beforeHash?: string; limit?: number }
+  ): Promise<unknown[]> {
+    return this.request({
+      path: "/account/transactions",
+      params: { account, ...params },
+    });
+  }
+
+  async getAccountStakeAccounts(account: string): Promise<unknown[]> {
+    return this.request({
+      path: "/account/stakeAccounts",
+      params: { account },
+    });
+  }
+
+  async getAccountSplTransfers(
+    account: string,
+    params?: { offset?: number; limit?: number; fromTime?: number; toTime?: number }
+  ): Promise<unknown[]> {
+    return this.request({
+      path: "/account/splTransfers",
+      params: { account, ...params },
+    });
+  }
+
+  async getAccountSolTransfers(
+    account: string,
+    params?: { offset?: number; limit?: number; fromTime?: number; toTime?: number }
+  ): Promise<unknown[]> {
+    return this.request({
+      path: "/account/solTransfers",
+      params: { account, ...params },
+    });
+  }
+
+  async getAccountInfo(account: string): Promise<unknown> {
+    return this.request({
+      path: `/account/${account}`,
+    });
+  }
+
+  // ========== Token APIs ==========
+
+  async getTokenHolders(
+    tokenAddress: string,
+    params?: { offset?: number; limit?: number }
+  ): Promise<unknown[]> {
+    return this.request({
+      path: "/token/holders",
+      params: { tokenAddress, ...params },
+    });
+  }
+
+  async getTokenMeta(tokenAddress: string): Promise<unknown> {
+    return this.request({
+      path: "/token/meta",
+      params: { tokenAddress },
+    });
+  }
+
+  // ========== Market APIs ==========
+
+  async getMarketToken(tokenAddress: string): Promise<unknown> {
+    return this.request({
+      path: `/market/token/${tokenAddress}`,
+    });
+  }
+
+  // ========== Chain Info ==========
+
+  async getChainInfo(): Promise<{
+    blockHeight: number;
+    currentEpoch: number;
+    absoluteSlot: number;
+    transactionCount: number;
+  }> {
+    return this.request({
+      path: "/chaininfo",
+    });
+  }
+}

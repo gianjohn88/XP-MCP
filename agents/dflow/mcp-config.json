@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "dflow": {
+      "command": "npx",
+      "args": ["tsx", "agents/dflow/mcp-server/src/index.ts"],
+      "env": {
+        "DFLOW_API_KEY": "${DFLOW_API_KEY}"
+      }
+    }
+  }
+}

@@ -13,6 +13,7 @@ When working with any of these APIs/services, ALWAYS read the corresponding CLAU
 | Helius, Solana NFTs, DAS, enhanced transactions | Helius Agent | `agents/helius/CLAUDE.md` |
 | Privacy Cash, private transactions, privacy layer | Privacy Cash Agent | `agents/privacy-cash/CLAUDE.md` |
 | Jupiter, token swaps, DEX aggregator | Jupiter Agent | `agents/jupiter/CLAUDE.md` |
+| DFlow, imperative/declarative swaps, intents | DFlow Agent | `agents/dflow/CLAUDE.md` |
 | GitHub API, repos, issues, PRs | GitHub Agent | `agents/github/CLAUDE.md` (coming soon) |
 | Stripe, payments, subscriptions | Stripe Agent | `agents/stripe/CLAUDE.md` (coming soon) |
 
@@ -47,6 +48,12 @@ When working with any of these APIs/services, ALWAYS read the corresponding CLAU
 2. Use the MCP tools if available (`jupiter_get_quote`, etc.)
 3. Reference `agents/jupiter/examples/` for working code
 4. Check `agents/jupiter/errors.md` for error handling
+
+### If user asks about DFlow or declarative/intent swaps:
+1. Read `agents/dflow/CLAUDE.md` for complete API knowledge
+2. Use the MCP tools if available (`dflow_get_quote`, `dflow_submit_intent`, etc.)
+3. Reference `agents/dflow/examples/` for working code
+4. Check `agents/dflow/errors.md` for error handling
 
 ### If user wants to build something with a specialist API:
 1. First identify which specialist applies
@@ -113,6 +120,18 @@ When the MCP server is connected, these tools are available:
 - `jupiter_get_tradable_mints` - Get tradable token list
 - `jupiter_get_indexed_route_map` - Get available routes
 - `jupiter_health_check` - Check API health
+
+**DFlow (10 tools):**
+- `dflow_get_quote` - Get imperative swap quote
+- `dflow_get_swap_transaction` - Get swap transaction
+- `dflow_get_swap_instructions` - Get swap instructions
+- `dflow_get_order` - Get quote + transaction (unified)
+- `dflow_get_order_status` - Check async order status
+- `dflow_submit_intent` - Submit declarative swap intent
+- `dflow_get_intent_status` - Check intent status
+- `dflow_get_tokens` - Get supported tokens
+- `dflow_get_venues` - Get available DEXes
+- `dflow_health_check` - Check API health
 
 ## Key Rules
 

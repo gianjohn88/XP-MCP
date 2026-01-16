@@ -325,3 +325,44 @@ Solana's leading DEX aggregator - best swap rates across all DEXes.
 |------|-------------|
 | `jupiter_get_indexed_route_map` | Get available routes |
 | `jupiter_health_check` | Check API health |
+
+---
+
+## DFlow Agent
+
+Solana DEX aggregator with imperative and declarative (intent-based) swaps.
+
+### Imperative Swap
+
+| Tool | Description |
+|------|-------------|
+| `dflow_get_quote` | Get swap quote with route |
+| `dflow_get_swap_transaction` | Get transaction to sign |
+| `dflow_get_swap_instructions` | Get instructions for custom tx |
+
+### Order API
+
+| Tool | Description |
+|------|-------------|
+| `dflow_get_order` | Get quote + transaction in one call |
+| `dflow_get_order_status` | Check async order status |
+
+### Declarative Swap
+
+| Tool | Description |
+|------|-------------|
+| `dflow_submit_intent` | Submit swap intent |
+| `dflow_get_intent_status` | Check intent status |
+
+### Token & Venue
+
+| Tool | Description |
+|------|-------------|
+| `dflow_get_tokens` | Get supported tokens |
+| `dflow_get_venues` | Get available DEXes |
+
+### Utility
+
+| Tool | Description |
+|------|-------------|
+| `dflow_health_check` | Check API health |

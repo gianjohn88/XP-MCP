@@ -207,3 +207,58 @@ All tools return JSON with this structure:
   "timestamp": "2024-01-01T00:00:00Z"
 }
 ```
+
+---
+
+## Helius Agent
+
+### DAS (Digital Asset Standard)
+
+| Tool | Description |
+|------|-------------|
+| `helius_get_asset` | Get asset by ID |
+| `helius_get_asset_batch` | Get multiple assets |
+| `helius_get_assets_by_owner` | Get assets owned by address |
+| `helius_get_assets_by_creator` | Get assets by creator |
+| `helius_get_assets_by_authority` | Get assets by authority |
+| `helius_get_assets_by_group` | Get assets in collection |
+| `helius_search_assets` | Search with filters |
+| `helius_get_asset_proof` | Get cNFT merkle proof |
+| `helius_get_asset_proof_batch` | Batch get proofs |
+| `helius_get_signatures_for_asset` | Get signatures for asset |
+| `helius_get_token_accounts` | Get token accounts |
+| `helius_get_nft_editions` | Get NFT editions |
+
+### Enhanced Transactions
+
+| Tool | Description |
+|------|-------------|
+| `helius_parse_transactions` | Parse signatures to human-readable |
+| `helius_get_parsed_transaction_history` | Get parsed history for address |
+
+### RPC Enhanced
+
+| Tool | Description |
+|------|-------------|
+| `helius_get_priority_fee_estimate` | Get priority fee estimate |
+| `helius_get_transactions_for_address` | Full transaction history |
+
+### Webhooks
+
+| Tool | Description |
+|------|-------------|
+| `helius_get_all_webhooks` | List all webhooks |
+| `helius_get_webhook` | Get webhook by ID |
+| `helius_create_webhook` | Create webhook |
+| `helius_edit_webhook` | Update webhook |
+| `helius_delete_webhook` | Delete webhook |
+| `helius_append_addresses_to_webhook` | Add addresses |
+| `helius_remove_addresses_from_webhook` | Remove addresses |
+
+### Utility
+
+| Tool | Description |
+|------|-------------|
+| `helius_get_names` | Get domain names for address |
+| `helius_get_balances` | Get SOL and token balances |
+| `helius_health_check` | Check API health |

@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "helius": {
+      "command": "npx",
+      "args": ["tsx", "agents/helius/mcp-server/src/index.ts"],
+      "env": {
+        "HELIUS_API_KEY": "${HELIUS_API_KEY}"
+      }
+    }
+  }
+}

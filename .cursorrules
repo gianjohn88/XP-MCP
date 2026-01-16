@@ -10,6 +10,7 @@ When working with any of these APIs/services, ALWAYS read the corresponding CLAU
 |-------|------------|--------------|
 | Polymarket, prediction markets, trading | Polymarket Agent | `agents/polymarket/CLAUDE.md` |
 | Solscan, Solana blockchain, tokens, wallets | Solscan Agent | `agents/solscan/CLAUDE.md` |
+| Helius, Solana NFTs, DAS, enhanced transactions | Helius Agent | `agents/helius/CLAUDE.md` |
 | GitHub API, repos, issues, PRs | GitHub Agent | `agents/github/CLAUDE.md` (coming soon) |
 | Stripe, payments, subscriptions | Stripe Agent | `agents/stripe/CLAUDE.md` (coming soon) |
 
@@ -20,6 +21,18 @@ When working with any of these APIs/services, ALWAYS read the corresponding CLAU
 2. Use the MCP tools if available (`polymarket_get_markets`, etc.)
 3. Reference `agents/polymarket/examples/` for working code
 4. Check `agents/polymarket/errors.md` for error handling
+
+### If user asks about Solscan:
+1. Read `agents/solscan/CLAUDE.md` for complete API knowledge
+2. Use the MCP tools if available (`solscan_account_portfolio`, etc.)
+3. Reference `agents/solscan/examples/` for working code
+4. Check `agents/solscan/errors.md` for error handling
+
+### If user asks about Helius:
+1. Read `agents/helius/CLAUDE.md` for complete API knowledge
+2. Use the MCP tools if available (`helius_get_assets_by_owner`, etc.)
+3. Reference `agents/helius/examples/` for working code
+4. Check `agents/helius/errors.md` for error handling
 
 ### If user wants to build something with a specialist API:
 1. First identify which specialist applies
@@ -40,7 +53,7 @@ When the MCP server is connected, these tools are available:
 - `polymarket_get_positions` - Get wallet positions
 - ... and 44 more
 
-**Solscan (50+ tools):**
+**Solscan (60+ tools):**
 - `solscan_account_portfolio` - Get wallet portfolio
 - `solscan_account_transfer` - Get transfer history
 - `solscan_account_defi_activities` - Get DeFi activities
@@ -48,7 +61,19 @@ When the MCP server is connected, these tools are available:
 - `solscan_token_price` - Get token price
 - `solscan_token_trending` - Get trending tokens
 - `solscan_transaction_decoded` - Get decoded transaction
-- ... and 43 more
+- `solscan_public_*` - Public API tools (no auth required)
+- ... and 50+ more
+
+**Helius (30+ tools):**
+- `helius_get_asset` - Get asset by ID
+- `helius_get_assets_by_owner` - Get all assets for wallet
+- `helius_get_assets_by_group` - Get collection NFTs
+- `helius_search_assets` - Search with filters
+- `helius_parse_transactions` - Parse to human-readable
+- `helius_get_parsed_transaction_history` - Get parsed history
+- `helius_create_webhook` - Create event subscription
+- `helius_get_priority_fee_estimate` - Get priority fees
+- ... and 22 more
 
 ## Key Rules
 

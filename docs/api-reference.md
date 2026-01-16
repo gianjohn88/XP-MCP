@@ -293,3 +293,35 @@ Privacy layer for Solana - private SOL and SPL token transactions.
 | `privacy_cash_get_relayer_status` | Check relayer status |
 | `privacy_cash_estimate_fees` | Estimate fees |
 | `privacy_cash_health_check` | Check service health |
+
+---
+
+## Jupiter Agent
+
+Solana's leading DEX aggregator - best swap rates across all DEXes.
+
+### Quote & Swap
+
+| Tool | Description |
+|------|-------------|
+| `jupiter_get_quote` | Get swap quote with best route |
+| `jupiter_get_swap_transaction` | Get transaction to sign |
+| `jupiter_get_swap_instructions` | Get instructions for custom tx |
+
+### Price & Tokens
+
+| Tool | Description |
+|------|-------------|
+| `jupiter_get_price` | Get token price in USD |
+| `jupiter_get_prices` | Get multiple token prices |
+| `jupiter_get_token_list` | Get verified token list |
+| `jupiter_search_tokens` | Search tokens |
+| `jupiter_get_token` | Get token info |
+| `jupiter_get_tradable_mints` | Get tradable tokens |
+
+### Utility
+
+| Tool | Description |
+|------|-------------|
+| `jupiter_get_indexed_route_map` | Get available routes |
+| `jupiter_health_check` | Check API health |

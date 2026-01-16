@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "jupiter": {
+      "command": "npx",
+      "args": ["tsx", "agents/jupiter/mcp-server/src/index.ts"],
+      "env": {
+        "JUPITER_API_KEY": "${JUPITER_API_KEY}"
+      }
+    }
+  }
+}

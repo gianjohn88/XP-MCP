@@ -12,6 +12,7 @@ When working with any of these APIs/services, ALWAYS read the corresponding CLAU
 | Solscan, Solana blockchain, tokens, wallets | Solscan Agent | `agents/solscan/CLAUDE.md` |
 | Helius, Solana NFTs, DAS, enhanced transactions | Helius Agent | `agents/helius/CLAUDE.md` |
 | Privacy Cash, private transactions, privacy layer | Privacy Cash Agent | `agents/privacy-cash/CLAUDE.md` |
+| Jupiter, token swaps, DEX aggregator | Jupiter Agent | `agents/jupiter/CLAUDE.md` |
 | GitHub API, repos, issues, PRs | GitHub Agent | `agents/github/CLAUDE.md` (coming soon) |
 | Stripe, payments, subscriptions | Stripe Agent | `agents/stripe/CLAUDE.md` (coming soon) |
 
@@ -40,6 +41,12 @@ When working with any of these APIs/services, ALWAYS read the corresponding CLAU
 2. Use the MCP tools if available (`privacy_cash_deposit_sol`, etc.)
 3. Reference `agents/privacy-cash/examples/` for working code
 4. Check `agents/privacy-cash/errors.md` for error handling
+
+### If user asks about Jupiter or swapping tokens:
+1. Read `agents/jupiter/CLAUDE.md` for complete API knowledge
+2. Use the MCP tools if available (`jupiter_get_quote`, etc.)
+3. Reference `agents/jupiter/examples/` for working code
+4. Check `agents/jupiter/errors.md` for error handling
 
 ### If user wants to build something with a specialist API:
 1. First identify which specialist applies
@@ -93,6 +100,19 @@ When the MCP server is connected, these tools are available:
 - `privacy_cash_get_relayer_status` - Check relayer status
 - `privacy_cash_estimate_fees` - Estimate transaction fees
 - `privacy_cash_health_check` - Check service health
+
+**Jupiter (12 tools):**
+- `jupiter_get_quote` - Get swap quote with best route
+- `jupiter_get_swap_transaction` - Get transaction to sign
+- `jupiter_get_swap_instructions` - Get instructions for custom tx
+- `jupiter_get_price` - Get token price in USD
+- `jupiter_get_prices` - Get multiple token prices
+- `jupiter_get_token_list` - Get verified token list
+- `jupiter_search_tokens` - Search tokens by name/symbol
+- `jupiter_get_token` - Get token info by mint
+- `jupiter_get_tradable_mints` - Get tradable token list
+- `jupiter_get_indexed_route_map` - Get available routes
+- `jupiter_health_check` - Check API health
 
 ## Key Rules
 

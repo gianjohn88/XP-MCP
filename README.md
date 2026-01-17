@@ -69,7 +69,7 @@ curl -X POST http://212.85.84.41:31777/v1/binance/get_ticker_price \
 | **Exchanges** | binance, bybit, coinbase, okx, hyperliquid |
 | **Markets** | polymarket, kalshi |
 | **Data** | coingecko, coinmarketcap, bitpay |
-| **DeFi** | lighter, onlybags |
+| **DeFi** | lighter, bagsapp |
 | **Social** | twitter, reddit, discord, slack, linkedin, soundcloud |
 | **Dev** | github, supabase, redis, pinata |
 | **Cloud** | google-api, google-calendar, salesforce |

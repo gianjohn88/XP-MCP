@@ -80,25 +80,13 @@ sequenceDiagram
     XP-->>You: Data
 ```
 
-## The Problem We Solve
+## The Problem
 
-```mermaid
-graph LR
-    subgraph "Without XP-MCP"
-        LLM1[LLM] --> |"Guesses endpoint"| WRONG[Wrong API Call]
-        WRONG --> ERROR[Error / Hallucination]
-    end
-    
-    subgraph "With XP-MCP"
-        LLM2[LLM] --> |"Gets CLAUDE.md"| CORRECT[Verified Endpoint]
-        CORRECT --> SUCCESS[Working Code]
-    end
-    
-    style ERROR fill:#ffcdd2,stroke:#c62828
-    style SUCCESS fill:#c8e6c9,stroke:#2e7d32
-    style LLM1 fill:#e0e0e0,stroke:#333
-    style LLM2 fill:#3b82f6,stroke:#333,color:#fff
-```
+| Without XP-MCP | With XP-MCP |
+|:---------------|:------------|
+| LLM guesses endpoints | LLM gets verified docs |
+| Hallucinated parameters | Accurate schemas |
+| Broken code | Working code |
 
 ---
 

@@ -1,12 +1,13 @@
+<div align="center">
+
 # Agent Specialists
 
-<p align="center">
-  <img src="xpmcp.png" alt="XP MCP" width="400">
-</p>
+<img src="xpmcp.png" alt="XP MCP" width="400">
 
-<p align="center">
-  <a href="https://x.com/xp">𝕏 Twitter</a> · <a href="https://xp.wtf">🌐 Website</a>
-</p>
+[![Twitter](https://img.shields.io/badge/Twitter-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/xp)
+[![Website](https://img.shields.io/badge/Website-000000?style=for-the-badge&logo=googlechrome&logoColor=white)](https://xp.wtf)
+
+</div>
 
 A library of 40 specialized AI agents with deep API knowledge and MCP integration.
 

@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="xpmcp.png" width="600" alt="XP-MCP Logo" style="border-radius: 10px; box-shadow: 0 0 20px rgba(0,0,0,0.1);">
+<img src="xpmcp.png" width="450" alt="XP-MCP Logo" style="border-radius: 8px;">
 
 # Agent Specialists
 
@@ -15,20 +15,19 @@
 </div>
 
 <br>
-<br>
 
-## ⚡ What is this?
+## What is this?
 
 **Agent Specialists** solves the AI hallucination problem. Instead of guessing API endpoints, we provide specialized agents injected with **verified, production-tested documentation**.
 
-- **🎯 40+ Specialized Agents**: From Solana DeFi to Stripe Payments.
-- **🧠 Zero Hallucinations**: Context-injected `CLAUDE.md` files ensure accuracy.
-- **⚡ Live Execution**: Built-in MCP server to run tools immediately.
-- **🚀 Production Ready**: HTTP API included for scaling to thousands of users.
+- **40+ Specialized Agents**: From Solana DeFi to Stripe Payments.
+- **Zero Hallucinations**: Context-injected `CLAUDE.md` files ensure accuracy.
+- **Live Execution**: Built-in MCP server to run tools immediately.
+- **Production Ready**: HTTP API included for scaling to thousands of users.
 
 ---
 
-## 🚀 Quick Start
+## Quick Start
 
 ### Use the Hosted API
 
@@ -66,11 +65,11 @@ Add to your `.cursor/mcp.json`:
 
 ---
 
-## 🧩 Agent Library
+## Agent Library
 
 <div align="center">
 
-| **Solana & DeFi** | **Exchanges & Data** | **Web2 & Infra** |
+| Solana & DeFi | Exchanges & Data | Web2 & Infra |
 |:---:|:---:|:---:|
 | `solscan` `helius` | `binance` `coinbase` | `twitter` `discord` |
 | `jupiter` `raydium` | `bybit` `okx` | `github` `slack` |
@@ -83,7 +82,7 @@ Add to your `.cursor/mcp.json`:
 <br>
 
 <details>
-<summary><strong>👇 Click to view detailed capabilities for all 40 agents</strong></summary>
+<summary><strong>Click to view detailed capabilities for all 40 agents</strong></summary>
 
 <br>
 
@@ -133,18 +132,18 @@ Add to your `.cursor/mcp.json`:
 
 ---
 
-## 🛠️ API Reference
+## API Reference
 
 **Base URL**: `http://212.85.84.41:31777`
 
 | Endpoint | Method | Description | Auth |
 | :--- | :---: | :--- | :---: |
-| `/health` | `GET` | Check API status | ❌ |
-| `/agents` | `GET` | List all available specialists | ❌ |
-| `/agents/{name}` | `GET` | Get agent tools & details | ❌ |
-| `/agents/{name}/context` | `GET` | Get verified context (CLAUDE.md) | ❌ |
-| `/v1/{agent}/{tool}` | `POST` | Execute a specific tool | 🔑 |
-| `/admin/keys` | `POST` | Generate new API keys | 🛡️ |
+| `/health` | `GET` | Check API status | No |
+| `/agents` | `GET` | List all available specialists | No |
+| `/agents/{name}` | `GET` | Get agent tools & details | No |
+| `/agents/{name}/context` | `GET` | Get verified context (CLAUDE.md) | No |
+| `/v1/{agent}/{tool}` | `POST` | Execute a specific tool | Key |
+| `/admin/keys` | `POST` | Generate new API keys | Admin |
 
 ---
 

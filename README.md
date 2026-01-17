@@ -2,13 +2,19 @@
   <img src="XPLOGO.png" width="120">
 </p>
 
-# XP-MCP: Specialized AI Agents with Verified API Knowledge
+<h1 align="center">XP-MCP: Specialized AI Agents with Verified API Knowledge</h1>
 
-[![Discord](https://img.shields.io/badge/Discord-Join%20Server-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.gg/xp)
-[![X.com](https://img.shields.io/badge/X.com-Follow-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/xp)
-[![Website](https://img.shields.io/badge/Website-xp.wtf-3b82f6?style=flat-square&logo=google-chrome&logoColor=white)](https://xp.wtf)
+<p align="center">
+  <a href="https://x.com/xp"><img src="https://img.shields.io/badge/X.com-Follow-000000?style=for-the-badge&logo=x&logoColor=white" alt="X.com"></a>
+  &nbsp;&nbsp;
+  <a href="https://xp.wtf"><img src="https://img.shields.io/badge/Website-xp.wtf-3b82f6?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Website"></a>
+</p>
 
+<p align="center">
 XP-MCP is a library of 40+ specialized AI agents, each with deep knowledge of specific APIs. Instead of hallucinating endpoints, these agents are injected with verified documentation, schemas, and working examples. Deploy them via our hosted API or run locally with MCP.
+</p>
+
+---
 
 ## Table of Contents
 
@@ -58,7 +64,7 @@ curl -X POST http://212.85.84.41:31777/v1/binance/get_ticker_price \
 ## Available Agents
 
 | Category | Agents |
-|----------|--------|
+|:--------:|--------|
 | **Solana** | solscan, helius, jupiter, raydium, meteora, moonshot, dflow, vanish, sol-incinerator, privacy-cash |
 | **Exchanges** | binance, bybit, coinbase, okx, hyperliquid |
 | **Markets** | polymarket, kalshi |
@@ -73,15 +79,15 @@ curl -X POST http://212.85.84.41:31777/v1/binance/get_ticker_price \
 
 ## API Reference
 
+<p align="center"><b>Base URL:</b> <code>http://212.85.84.41:31777</code></p>
+
 | Endpoint | Method | Description |
-|----------|--------|-------------|
+|:---------|:------:|:------------|
 | `/health` | GET | Service status |
 | `/agents` | GET | List all available agents |
 | `/agents/{name}` | GET | Get agent details and tools |
 | `/agents/{name}/context` | GET | Get CLAUDE.md for context injection |
 | `/v1/{agent}/{tool}` | POST | Execute a specific tool (requires API key) |
-
-**Base URL:** `http://212.85.84.41:31777`
 
 ## Local Setup
 

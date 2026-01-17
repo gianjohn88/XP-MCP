@@ -1,48 +1,64 @@
 <div align="center">
 
-<img src="xpmcp.png" alt="XP MCP" width="350">
+<img src="xpmcp.png" width="600" alt="XP-MCP Logo" style="border-radius: 10px; box-shadow: 0 0 20px rgba(0,0,0,0.1);">
 
 # Agent Specialists
 
-**40 specialized AI agents with deep API knowledge and MCP integration**
+**The complete library of specialized AI agents with deep API knowledge.**
 
-[![Twitter](https://img.shields.io/badge/Twitter-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/xp)
-[![Website](https://img.shields.io/badge/Website-000000?style=flat-square&logo=googlechrome&logoColor=white)](https://xp.wtf)
+<br>
+
+[![Twitter](https://img.shields.io/badge/X-Follow%20@xp-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/xp)
+&nbsp;&nbsp;&nbsp;&nbsp;
+[![Website](https://img.shields.io/badge/Website-xp.wtf-3b82f6?style=for-the-badge&logo=google-chrome&logoColor=white)](https://xp.wtf)
 
 </div>
 
+<br>
+<br>
+
+## ⚡ What is this?
+
+**Agent Specialists** solves the AI hallucination problem. Instead of guessing API endpoints, we provide specialized agents injected with **verified, production-tested documentation**.
+
+- **🎯 40+ Specialized Agents**: From Solana DeFi to Stripe Payments.
+- **🧠 Zero Hallucinations**: Context-injected `CLAUDE.md` files ensure accuracy.
+- **⚡ Live Execution**: Built-in MCP server to run tools immediately.
+- **🚀 Production Ready**: HTTP API included for scaling to thousands of users.
+
 ---
 
-### Why
+## 🚀 Quick Start
 
-AI assistants hallucinate API endpoints and schemas. This project provides verified documentation and live API execution.
+### Use the Hosted API
 
-### What's Included
+We run a production cluster for you. No setup required.
 
-- Complete API documentation for each agent
-- Working code examples
-- MCP tools for live execution
-- Production HTTP API server
-
----
-
-## Quick Start
-
-**HTTP API**
+**1. Get Verified Context**
+Inject this into your LLM's system prompt to make it an expert:
 ```bash
-curl http://your-server:3000/v1/binance/get_ticker_price \
-  -H "x-api-key: your-key" \
+curl http://212.85.84.41:31777/agents/binance/context
+```
+
+**2. Execute Tools**
+Let the agent perform actions for you:
+```bash
+curl -X POST http://212.85.84.41:31777/v1/binance/get_ticker_price \
+  -H "x-api-key: xp_b175919efc034d489d90bc60fb9906a7" \
   -H "Content-Type: application/json" \
   -d '{"symbol":"BTCUSDT"}'
 ```
 
-**Local MCP** — Add to `.cursor/mcp.json`:
+### Or Run Locally
+
+Add to your `.cursor/mcp.json`:
 ```json
 {
   "mcpServers": {
-    "polymarket": {
+    "github": {
       "command": "npx",
-      "args": ["tsx", "agents/polymarket/mcp-server/src/index.ts"]
+      "args": ["tsx", "agents/github/mcp-server/src/index.ts"],
+      "env": { "GITHUB_TOKEN": "your-token" }
     }
   }
 }
@@ -50,179 +66,92 @@ curl http://your-server:3000/v1/binance/get_ticker_price \
 
 ---
 
-## Endpoints
+## 🧩 Agent Library
 
-| Route | Method | Description |
-|:------|:------:|:------------|
-| `/health` | GET | Health check |
-| `/agents` | GET | List agents |
-| `/agents/{agent}/context` | GET | Get CLAUDE.md |
-| `/v1/{agent}/{tool}` | POST | Execute tool |
-| `/admin/keys` | POST | Create API key |
+<div align="center">
 
----
+| **Solana & DeFi** | **Exchanges & Data** | **Web2 & Infra** |
+|:---:|:---:|:---:|
+| `solscan` `helius` | `binance` `coinbase` | `twitter` `discord` |
+| `jupiter` `raydium` | `bybit` `okx` | `github` `slack` |
+| `meteora` `moonshot` | `hyperliquid` `kalshi` | `stripe` `paypal` |
+| `dflow` `vanish` | `polymarket` `bitpay` | `google` `salesforce` |
+| `privacy-cash` | `coingecko` `cmc` | `twilio` `mailchimp` |
 
-## Agents
+</div>
 
-<details>
-<summary><b>Solana</b></summary>
-
-| Agent | Description |
-|:------|:------------|
-| solscan | Blockchain explorer |
-| helius | RPC, DAS, NFTs |
-| jupiter | DEX aggregator |
-| raydium | AMM, pools |
-| meteora | DLMM |
-| moonshot | Token launches |
-| dflow | Swaps |
-| privacy-cash | Private txs |
-| vanish | Stealth swaps |
-| sol-incinerator | Burn tokens |
-
-</details>
+<br>
 
 <details>
-<summary><b>Exchanges</b></summary>
+<summary><strong>👇 Click to view detailed capabilities for all 40 agents</strong></summary>
 
-| Agent | Description |
-|:------|:------------|
-| binance | Spot trading |
-| bybit | Derivatives |
-| coinbase | Exchange |
-| okx | Unified trading |
-| hyperliquid | Perps |
+<br>
 
-</details>
-
-<details>
-<summary><b>Prediction Markets</b></summary>
-
-| Agent | Description |
-|:------|:------------|
-| polymarket | CLOB, Gamma |
-| kalshi | Event contracts |
-
-</details>
-
-<details>
-<summary><b>Crypto Data</b></summary>
-
-| Agent | Description |
-|:------|:------------|
-| coinmarketcap | Market cap |
-| coingecko | Prices |
-| bitpay | Rates |
-
-</details>
-
-<details>
-<summary><b>DeFi</b></summary>
-
-| Agent | Description |
-|:------|:------------|
-| lighter | Trading |
-| onlybags | Platform |
-
-</details>
-
-<details>
-<summary><b>Social</b></summary>
-
-| Agent | Description |
-|:------|:------------|
-| twitter | X API |
-| reddit | Posts |
-| linkedin | Networking |
-| discord | Bots |
-| slack | Messaging |
-| soundcloud | Audio |
-
-</details>
-
-<details>
-<summary><b>Development</b></summary>
-
-| Agent | Description |
-|:------|:------------|
-| github | Repos, PRs |
-| supabase | Database |
-| redis | Caching |
-| pinata | IPFS |
-
-</details>
-
-<details>
-<summary><b>Cloud</b></summary>
-
-| Agent | Description |
-|:------|:------------|
-| google-api | Drive, Sheets |
-| google-calendar | Calendar |
-| salesforce | CRM |
-
-</details>
-
-<details>
-<summary><b>Payments</b></summary>
-
-| Agent | Description |
-|:------|:------------|
-| stripe | Payments |
-| paypal | Payments |
-| twilio | SMS |
-| mailchimp | Email |
-
-</details>
-
-<details>
-<summary><b>AI</b></summary>
-
-| Agent | Description |
-|:------|:------------|
-| gemini | Text generation |
+| Category | Agent | Capabilities |
+| :--- | :--- | :--- |
+| **Solana** | **solscan** | Wallet tracking, token metadata, transaction history |
+| | **helius** | High-performance RPC, webhooks, NFT data |
+| | **jupiter** | Best-price token swaps, DCA, limit orders |
+| | **raydium** | Liquidity pools, farming, AMM swaps |
+| | **meteora** | DLMM concentrated liquidity positions |
+| | **moonshot** | Token launchpad, bonding curves |
+| | **dflow** | Intent-based trading, order flow |
+| | **vanish** | Privacy-preserving transactions |
+| | **sol-incinerator** | Burn tokens to reclaim rent |
+| **Markets** | **polymarket** | Prediction market discovery, CLOB trading |
+| | **kalshi** | Regulated event contracts |
+| **Exchanges** | **binance** | Spot trading, extensive market data |
+| | **bybit** | Derivatives, perpetuals, options |
+| | **coinbase** | Regulated crypto exchange data |
+| | **okx** | Unified account trading |
+| | **hyperliquid** | High-performance decentralized perps |
+| **Data** | **coingecko** | Global crypto prices, market cap |
+| | **coinmarketcap** | Listings, quotes, metadata |
+| | **bitpay** | Crypto payment rates and invoices |
+| **DeFi** | **lighter** | Orderbook-based DEX |
+| | **onlybags** | Social fi platform data |
+| **Social** | **twitter** | Search tweets, user lookups |
+| | **reddit** | Subreddit posts, comments, search |
+| | **discord** | Server info, channel management |
+| | **slack** | Channel history, messaging |
+| | **linkedin** | Profile data, networking |
+| | **soundcloud** | Track search, user profiles |
+| **Dev** | **github** | Repo management, issues, PRs |
+| | **supabase** | Database query, auth, storage |
+| | **redis** | Key-value store operations |
+| | **pinata** | IPFS pinning and storage |
+| **Cloud** | **google-api** | Drive, Sheets, Docs integration |
+| | **google-calendar** | Event scheduling and management |
+| | **salesforce** | CRM object queries |
+| **Payments** | **stripe** | Customer management, payments |
+| | **paypal** | Orders, subscriptions |
+| **Comms** | **twilio** | SMS sending, voice calls |
+| | **mailchimp** | Email campaigns, subscriber lists |
+| **AI** | **gemini** | Google's multimodal AI models |
 
 </details>
 
 ---
 
-## Public APIs
+## 🛠️ API Reference
 
-No credentials required:
+**Base URL**: `http://212.85.84.41:31777`
 
-`polymarket` `binance` `bybit` `coinbase` `okx` `hyperliquid` `coingecko` `kalshi` `bitpay` `github` `reddit` `raydium`
-
----
-
-## Deploy
-
-```bash
-cd server && npm install
-export REDIS_URL=redis://localhost:6379
-export ADMIN_KEY=your-key
-npx tsx src/index.ts
-```
-
----
-
-## Structure
-
-```
-agents/{name}/
-├── CLAUDE.md        # API docs
-├── errors.md        # Error codes
-├── examples/        # Code samples
-└── mcp-server/src/  # MCP server
-
-server/
-├── src/index.ts     # HTTP API
-└── src/api-clients.ts
-```
+| Endpoint | Method | Description | Auth |
+| :--- | :---: | :--- | :---: |
+| `/health` | `GET` | Check API status | ❌ |
+| `/agents` | `GET` | List all available specialists | ❌ |
+| `/agents/{name}` | `GET` | Get agent tools & details | ❌ |
+| `/agents/{name}/context` | `GET` | Get verified context (CLAUDE.md) | ❌ |
+| `/v1/{agent}/{tool}` | `POST` | Execute a specific tool | 🔑 |
+| `/admin/keys` | `POST` | Generate new API keys | 🛡️ |
 
 ---
 
 <div align="center">
 
-MIT License
+<br>
+
+**[xp.wtf](https://xp.wtf)**
 
 </div>

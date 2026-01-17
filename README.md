@@ -2,24 +2,52 @@
   <img src="XPLOGO.png" width="120">
 </p>
 
-<p align="center">
-  <a href="https://x.com/xp">x.com/xp</a> · <a href="https://xp.wtf">xp.wtf</a>
-</p>
+# XP-MCP: Specialized AI Agents with Verified API Knowledge
+
+[![Discord](https://img.shields.io/badge/Discord-Join%20Server-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.gg/xp)
+[![X.com](https://img.shields.io/badge/X.com-Follow-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/xp)
+[![Website](https://img.shields.io/badge/Website-xp.wtf-3b82f6?style=flat-square&logo=google-chrome&logoColor=white)](https://xp.wtf)
+
+XP-MCP is a library of 40+ specialized AI agents, each with deep knowledge of specific APIs. Instead of hallucinating endpoints, these agents are injected with verified documentation, schemas, and working examples. Deploy them via our hosted API or run locally with MCP.
+
+## Table of Contents
+
+- [Overview](#overview)
+- [Features](#features)
+- [Quick Start](#quick-start)
+- [Available Agents](#available-agents)
+- [API Reference](#api-reference)
+- [Local Setup](#local-setup)
 
 ---
 
-Specialized AI agents with verified API documentation. Prevents hallucinations by injecting real endpoint schemas, auth patterns, and working examples into context.
+## Overview
 
-**40 agents** covering Solana DeFi, exchanges, payments, social APIs, and more.
+LLMs frequently hallucinate API endpoints, parameters, and authentication flows. XP-MCP solves this by providing specialized agents that have been trained on verified, production-tested documentation for each API.
+
+Each agent includes:
+- **CLAUDE.md** - Complete API reference injected as context
+- **examples/** - Working TypeScript code samples
+- **mcp-server/** - Executable MCP tools for direct integration
+
+## Features
+
+- **40+ Specialized Agents** - Solana DeFi, exchanges, payments, social APIs, dev tools
+- **Zero Hallucinations** - Every endpoint, schema, and auth pattern is verified
+- **Hosted API** - Production-ready HTTP endpoints, no setup required
+- **MCP Compatible** - Works with Cursor, Claude Desktop, and any MCP client
+- **Context Injection** - Get raw CLAUDE.md to enhance any LLM
 
 ## Quick Start
 
-Inject verified context into any LLM:
+### Get Agent Context
+Inject verified API knowledge into any LLM:
 ```bash
 curl http://212.85.84.41:31777/agents/binance/context
 ```
 
-Execute tools directly:
+### Execute Tools
+Run agent tools directly via HTTP:
 ```bash
 curl -X POST http://212.85.84.41:31777/v1/binance/get_ticker_price \
   -H "x-api-key: xp_b175919efc034d489d90bc60fb9906a7" \
@@ -27,45 +55,62 @@ curl -X POST http://212.85.84.41:31777/v1/binance/get_ticker_price \
   -d '{"symbol":"BTCUSDT"}'
 ```
 
-## Agents
+## Available Agents
 
 | Category | Agents |
 |----------|--------|
-| Solana | solscan, helius, jupiter, raydium, meteora, moonshot, dflow, vanish, sol-incinerator, privacy-cash |
-| Exchanges | binance, bybit, coinbase, okx, hyperliquid |
-| Markets | polymarket, kalshi |
-| Data | coingecko, coinmarketcap, bitpay |
-| DeFi | lighter, onlybags |
-| Social | twitter, reddit, discord, slack, linkedin, soundcloud |
-| Dev | github, supabase, redis, pinata |
-| Cloud | google-api, google-calendar, salesforce |
-| Payments | stripe, paypal |
-| Comms | twilio, mailchimp |
-| AI | gemini |
+| **Solana** | solscan, helius, jupiter, raydium, meteora, moonshot, dflow, vanish, sol-incinerator, privacy-cash |
+| **Exchanges** | binance, bybit, coinbase, okx, hyperliquid |
+| **Markets** | polymarket, kalshi |
+| **Data** | coingecko, coinmarketcap, bitpay |
+| **DeFi** | lighter, onlybags |
+| **Social** | twitter, reddit, discord, slack, linkedin, soundcloud |
+| **Dev** | github, supabase, redis, pinata |
+| **Cloud** | google-api, google-calendar, salesforce |
+| **Payments** | stripe, paypal |
+| **Comms** | twilio, mailchimp |
+| **AI** | gemini |
 
-## API
+## API Reference
 
-```
-GET  /health              Status
-GET  /agents              List all
-GET  /agents/{name}       Agent tools
-GET  /agents/{name}/context   CLAUDE.md for injection
-POST /v1/{agent}/{tool}   Execute (requires key)
-```
+| Endpoint | Method | Description |
+|----------|--------|-------------|
+| `/health` | GET | Service status |
+| `/agents` | GET | List all available agents |
+| `/agents/{name}` | GET | Get agent details and tools |
+| `/agents/{name}/context` | GET | Get CLAUDE.md for context injection |
+| `/v1/{agent}/{tool}` | POST | Execute a specific tool (requires API key) |
+
+**Base URL:** `http://212.85.84.41:31777`
 
 ## Local Setup
 
-Add to `.cursor/mcp.json`:
+Add agents to your `.cursor/mcp.json`:
+
 ```json
 {
   "mcpServers": {
     "github": {
       "command": "npx",
       "args": ["tsx", "agents/github/mcp-server/src/index.ts"],
-      "env": { "GITHUB_TOKEN": "..." }
+      "env": {
+        "GITHUB_TOKEN": "your-token"
+      }
+    },
+    "binance": {
+      "command": "npx",
+      "args": ["tsx", "agents/binance/mcp-server/src/index.ts"],
+      "env": {
+        "BINANCE_API_KEY": "your-key",
+        "BINANCE_SECRET": "your-secret"
+      }
     }
   }
 }
 ```
 
-Each agent has `CLAUDE.md` (context), `examples/` (working code), and `mcp-server/` (tools).
+---
+
+<p align="center">
+  <a href="https://xp.wtf">xp.wtf</a>
+</p>

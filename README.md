@@ -1,8 +1,12 @@
 # Agent Specialists
 
-![XP MCP](xpmcp.png)
+<p align="center">
+  <img src="xpmcp.png" alt="XP MCP" width="400">
+</p>
 
-[x.com/xp](https://x.com/xp) | [xp.wtf](https://xp.wtf)
+<p align="center">
+  <a href="https://x.com/xp">𝕏 Twitter</a> · <a href="https://xp.wtf">🌐 Website</a>
+</p>
 
 A library of 40 specialized AI agents with deep API knowledge and MCP integration.
 

@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "salesforce": {
+      "command": "npx",
+      "args": ["tsx", "agents/salesforce/mcp-server/src/index.ts"],
+      "env": { "SF_INSTANCE_URL": "${SF_INSTANCE_URL}", "SF_ACCESS_TOKEN": "${SF_ACCESS_TOKEN}" }
+    }
+  }
+}

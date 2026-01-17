@@ -16,36 +16,97 @@ AI coding assistants hallucinate API endpoints, field names, and authentication 
 
 ## 📦 Available Agents
 
+### Solana Ecosystem
+| Agent | Description | Status |
+|-------|-------------|--------|
+| [solscan](./agents/solscan/) | Solana blockchain explorer | ✅ Ready |
+| [helius](./agents/helius/) | Solana RPC, DAS, webhooks | ✅ Ready |
+| [jupiter](./agents/jupiter/) | Solana DEX aggregator | ✅ Ready |
+| [raydium](./agents/raydium/) | AMM, liquidity pools | ✅ Ready |
+| [meteora](./agents/meteora/) | DLMM, concentrated liquidity | ✅ Ready |
+| [moonshot](./agents/moonshot/) | Bonding curves, token launches | ✅ Ready |
+| [dflow](./agents/dflow/) | Imperative/declarative swaps | ✅ Ready |
+| [privacy-cash](./agents/privacy-cash/) | Private transactions | ✅ Ready |
+| [vanish](./agents/vanish/) | Privacy trading, stealth swaps | ✅ Ready |
+| [sol-incinerator](./agents/sol-incinerator/) | Burn tokens, reclaim SOL | ✅ Ready |
+
+### Prediction Markets
 | Agent | Description | Status |
 |-------|-------------|--------|
 | [polymarket](./agents/polymarket/) | Prediction markets (CLOB, Gamma, Data APIs) | ✅ Ready |
-| solscan | Solana blockchain explorer | 🔜 Coming |
-| jupiter | Solana DEX aggregator | 🔜 Coming |
-| helius | Solana RPC & webhooks | 🔜 Coming |
-| birdeye | Solana token analytics | 🔜 Coming |
-| coingecko | Crypto prices & data | 🔜 Coming |
+| [kalshi](./agents/kalshi/) | Event contracts, regulated exchange | ✅ Ready |
+
+### Centralized Exchanges
+| Agent | Description | Status |
+|-------|-------------|--------|
+| [binance](./agents/binance/) | Spot trading, market data | ✅ Ready |
+| [bybit](./agents/bybit/) | Derivatives, perpetuals | ✅ Ready |
+| [coinbase](./agents/coinbase/) | Exchange trading | ✅ Ready |
+| [okx](./agents/okx/) | Unified trading (spot/derivatives) | ✅ Ready |
+| [hyperliquid](./agents/hyperliquid/) | Decentralized perpetuals | ✅ Ready |
+
+### Crypto Data & Analytics
+| Agent | Description | Status |
+|-------|-------------|--------|
+| [coinmarketcap](./agents/coinmarketcap/) | Market cap, listings, quotes | ✅ Ready |
+| [coingecko](./agents/coingecko/) | Crypto prices, market data | ✅ Ready |
+
+### DeFi & Trading
+| Agent | Description | Status |
+|-------|-------------|--------|
+| [lighter](./agents/lighter/) | DeFi trading platform | ✅ Ready |
+| [onlybags](./agents/onlybags/) | DeFi platform | ✅ Ready |
+
+### Payments
+| Agent | Description | Status |
+|-------|-------------|--------|
+| [bitpay](./agents/bitpay/) | Crypto payment processing | ✅ Ready |
+| [paypal](./agents/paypal/) | Online payments, payouts | ✅ Ready |
+| [stripe](./agents/stripe/) | Payment processing, subscriptions | ✅ Ready |
+
+### Artificial Intelligence
+| Agent | Description | Status |
+|-------|-------------|--------|
+| [gemini](./agents/gemini/) | Google Gemini AI | ✅ Ready |
+
+### Social Media & Communication
+| Agent | Description | Status |
+|-------|-------------|--------|
+| [twitter](./agents/twitter/) | X/Twitter API | ✅ Ready |
+| [reddit](./agents/reddit/) | Reddit posts, comments | ✅ Ready |
+| [linkedin](./agents/linkedin/) | Professional networking | ✅ Ready |
+| [discord](./agents/discord/) | Discord bots, messaging | ✅ Ready |
+| [slack](./agents/slack/) | Team collaboration | ✅ Ready |
+| [soundcloud](./agents/soundcloud/) | Audio streaming | ✅ Ready |
+
+### Development & Infrastructure
+| Agent | Description | Status |
+|-------|-------------|--------|
+| [github](./agents/github/) | Repos, issues, PRs | ✅ Ready |
+| [supabase](./agents/supabase/) | Database, auth, storage | ✅ Ready |
+| [redis](./agents/redis/) | Caching, data store | ✅ Ready |
+| [pinata](./agents/pinata/) | IPFS, Web3 storage | ✅ Ready |
+
+### Cloud & Productivity
+| Agent | Description | Status |
+|-------|-------------|--------|
+| [google-api](./agents/google-api/) | Drive, Sheets, Docs | ✅ Ready |
+| [google-calendar](./agents/google-calendar/) | Calendar management | ✅ Ready |
+| [salesforce](./agents/salesforce/) | CRM, SOQL queries | ✅ Ready |
+
+### Communication & Marketing
+| Agent | Description | Status |
+|-------|-------------|--------|
+| [twilio](./agents/twilio/) | SMS, voice calls | ✅ Ready |
+| [mailchimp](./agents/mailchimp/) | Email marketing | ✅ Ready |
+
+### Coming Soon
+| Agent | Description | Status |
+|-------|-------------|--------|
 | etherscan | Ethereum explorer | 🔜 Coming |
 | alchemy | Web3 infrastructure | 🔜 Coming |
-| stripe | Payment processing | 🔜 Coming |
-| twilio | SMS/Voice | 🔜 Coming |
-| sendgrid | Email | 🔜 Coming |
-| github | GitHub API | 🔜 Coming |
-| discord | Discord bot API | 🔜 Coming |
-| telegram | Telegram bot API | 🔜 Coming |
-| twitter | Twitter/X API | 🔜 Coming |
 | openai | OpenAI API | 🔜 Coming |
 | anthropic | Claude API | 🔜 Coming |
-| supabase | Database, Auth, Storage | 🔜 Coming |
-| firebase | Firebase services | 🔜 Coming |
-| notion | Notion API | 🔜 Coming |
-| airtable | Airtable API | 🔜 Coming |
-| google-sheets | Google Sheets API | 🔜 Coming |
-| google-drive | Google Drive API | 🔜 Coming |
-| shopify | E-commerce API | 🔜 Coming |
-| plaid | Banking/Finance | 🔜 Coming |
-| aws-s3 | AWS S3 storage | 🔜 Coming |
-| cloudflare | Workers, KV, R2 | 🔜 Coming |
-| vercel | Deployment API | 🔜 Coming |
 
 ## 🚀 Quick Start
 
@@ -91,19 +152,18 @@ Agent: [Uses polymarket_get_markets tool]
 agent-specialists/
 ├── README.md                    # This file
 ├── package.json                 # Project config
+├── .cursorrules                 # Agent routing rules
 ├── agents/
 │   ├── README.md               # How to create agents
-│   ├── polymarket/             # ✅ Polymarket specialist
-│   │   ├── CLAUDE.md           # Agent context (API docs, schemas)
-│   │   ├── README.md           # Usage documentation
-│   │   ├── errors.md           # Error reference
-│   │   ├── examples/           # Working code examples
-│   │   └── mcp-server/         # MCP server with tools
-│   ├── solscan/                # 🔜 Solscan specialist
-│   ├── jupiter/                # 🔜 Jupiter specialist
-│   └── ...
-├── shared/
-│   └── mcp-utils/              # Shared MCP utilities
+│   ├── polymarket/             # ✅ Prediction markets
+│   ├── solscan/                # ✅ Solana explorer
+│   ├── helius/                 # ✅ Solana RPC & DAS
+│   ├── jupiter/                # ✅ DEX aggregator
+│   ├── github/                 # ✅ GitHub API
+│   ├── stripe/                 # ✅ Payments
+│   ├── twilio/                 # ✅ SMS/Voice
+│   └── ...                     # 40+ more agents
+├── docs/                       # Documentation
 ├── templates/
 │   └── agent-template/         # Template for new agents
 └── scripts/

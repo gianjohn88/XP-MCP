@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "linkedin": {
+      "command": "npx",
+      "args": ["tsx", "agents/linkedin/mcp-server/src/index.ts"],
+      "env": { "LINKEDIN_ACCESS_TOKEN": "${LINKEDIN_ACCESS_TOKEN}" }
+    }
+  }
+}

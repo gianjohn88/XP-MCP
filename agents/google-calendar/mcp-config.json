@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "google-calendar": {
+      "command": "npx",
+      "args": ["tsx", "agents/google-calendar/mcp-server/src/index.ts"],
+      "env": { "GOOGLE_ACCESS_TOKEN": "${GOOGLE_ACCESS_TOKEN}" }
+    }
+  }
+}

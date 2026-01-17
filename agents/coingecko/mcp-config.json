@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "coingecko": {
+      "command": "npx",
+      "args": ["tsx", "agents/coingecko/mcp-server/src/index.ts"],
+      "env": {
+        "COINGECKO_API_KEY": "${COINGECKO_API_KEY}",
+        "COINGECKO_PRO": "false"
+      }
+    }
+  }
+}

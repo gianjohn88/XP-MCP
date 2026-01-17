@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "pinata": {
+      "command": "npx",
+      "args": ["tsx", "agents/pinata/mcp-server/src/index.ts"],
+      "env": { "PINATA_JWT": "${PINATA_JWT}" }
+    }
+  }
+}

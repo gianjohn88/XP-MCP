@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "lighter": {
+      "command": "npx",
+      "args": ["tsx", "agents/lighter/mcp-server/src/index.ts"],
+      "env": {
+        "LIGHTER_ADDRESS": "${LIGHTER_ADDRESS}",
+        "LIGHTER_PRIVATE_KEY": "${LIGHTER_PRIVATE_KEY}",
+        "LIGHTER_TESTNET": "true"
+      }
+    }
+  }
+}

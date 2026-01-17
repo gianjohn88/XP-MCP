@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "discord": {
+      "command": "npx",
+      "args": ["tsx", "agents/discord/mcp-server/src/index.ts"],
+      "env": { "DISCORD_BOT_TOKEN": "${DISCORD_BOT_TOKEN}" }
+    }
+  }
+}

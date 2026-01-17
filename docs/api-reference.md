@@ -564,3 +564,414 @@ Solana wallet cleanup tool - burn tokens, close accounts, reclaim SOL.
 |------|-------------|
 | `incinerator_status` | Check API status |
 | `incinerator_health_check` | Check API health |
+
+---
+
+## Binance Agent
+
+Binance Spot Trading API.
+
+### Market Data
+
+| Tool | Description |
+|------|-------------|
+| `binance_get_exchange_info` | Get exchange info |
+| `binance_get_ticker` | Get ticker price |
+| `binance_get_ticker_24hr` | Get 24hr stats |
+| `binance_get_orderbook` | Get order book |
+| `binance_get_trades` | Get recent trades |
+| `binance_get_klines` | Get candlestick data |
+| `binance_get_avg_price` | Get average price |
+
+### Trading (Authenticated)
+
+| Tool | Description |
+|------|-------------|
+| `binance_create_order` | Place new order |
+| `binance_cancel_order` | Cancel order |
+| `binance_cancel_all_orders` | Cancel all orders |
+| `binance_get_order` | Get order details |
+| `binance_get_open_orders` | Get open orders |
+| `binance_get_all_orders` | Get order history |
+
+### Account (Authenticated)
+
+| Tool | Description |
+|------|-------------|
+| `binance_get_account` | Get account info |
+| `binance_get_my_trades` | Get trade history |
+
+### Utility
+
+| Tool | Description |
+|------|-------------|
+| `binance_get_time` | Get server time |
+| `binance_health_check` | Check API health |
+
+---
+
+## Bybit Agent
+
+Bybit V5 Unified API for spot and derivatives.
+
+### Market Data
+
+| Tool | Description |
+|------|-------------|
+| `bybit_get_instruments` | Get instrument specs |
+| `bybit_get_orderbook` | Get order book |
+| `bybit_get_tickers` | Get ticker info |
+| `bybit_get_klines` | Get candlestick data |
+| `bybit_get_trades` | Get recent trades |
+| `bybit_get_funding_rate` | Get funding rate |
+
+### Trading (Authenticated)
+
+| Tool | Description |
+|------|-------------|
+| `bybit_create_order` | Place new order |
+| `bybit_amend_order` | Modify order |
+| `bybit_cancel_order` | Cancel order |
+| `bybit_cancel_all_orders` | Cancel all orders |
+| `bybit_get_open_orders` | Get open orders |
+| `bybit_get_order_history` | Get order history |
+
+### Position (Authenticated)
+
+| Tool | Description |
+|------|-------------|
+| `bybit_get_positions` | Get positions |
+| `bybit_set_leverage` | Set leverage |
+| `bybit_set_trading_stop` | Set TP/SL |
+
+### Account (Authenticated)
+
+| Tool | Description |
+|------|-------------|
+| `bybit_get_wallet_balance` | Get wallet balance |
+| `bybit_get_fee_rate` | Get fee rates |
+
+### Utility
+
+| Tool | Description |
+|------|-------------|
+| `bybit_get_server_time` | Get server time |
+| `bybit_health_check` | Check API health |
+
+---
+
+## Coinbase Agent
+
+Coinbase Exchange (Pro) API.
+
+### Market Data
+
+| Tool | Description |
+|------|-------------|
+| `coinbase_get_products` | Get all trading pairs |
+| `coinbase_get_product` | Get product details |
+| `coinbase_get_product_book` | Get order book |
+| `coinbase_get_product_ticker` | Get ticker |
+| `coinbase_get_product_trades` | Get recent trades |
+| `coinbase_get_product_candles` | Get candlestick data |
+| `coinbase_get_product_stats` | Get 24hr stats |
+
+### Trading (Authenticated)
+
+| Tool | Description |
+|------|-------------|
+| `coinbase_create_order` | Place new order |
+| `coinbase_cancel_order` | Cancel order |
+| `coinbase_cancel_all_orders` | Cancel all orders |
+| `coinbase_get_orders` | Get orders |
+| `coinbase_get_order` | Get order details |
+| `coinbase_get_fills` | Get fills/trades |
+
+### Account (Authenticated)
+
+| Tool | Description |
+|------|-------------|
+| `coinbase_get_accounts` | Get all accounts |
+| `coinbase_get_account` | Get account details |
+| `coinbase_get_account_history` | Get account history |
+| `coinbase_get_account_holds` | Get account holds |
+
+### Utility
+
+| Tool | Description |
+|------|-------------|
+| `coinbase_get_time` | Get server time |
+| `coinbase_health_check` | Check API health |
+
+---
+
+## OKX Agent
+
+OKX V5 Unified API for spot and derivatives.
+
+### Market Data
+
+| Tool | Description |
+|------|-------------|
+| `okx_get_instruments` | Get instrument specs |
+| `okx_get_orderbook` | Get order book |
+| `okx_get_ticker` | Get ticker |
+| `okx_get_tickers` | Get all tickers |
+| `okx_get_trades` | Get recent trades |
+| `okx_get_candles` | Get candlestick data |
+| `okx_get_funding_rate` | Get funding rate |
+
+### Trading (Authenticated)
+
+| Tool | Description |
+|------|-------------|
+| `okx_create_order` | Place new order |
+| `okx_amend_order` | Modify order |
+| `okx_cancel_order` | Cancel order |
+| `okx_cancel_all_orders` | Cancel all orders |
+| `okx_get_order` | Get order details |
+| `okx_get_open_orders` | Get open orders |
+| `okx_get_order_history` | Get order history |
+
+### Account (Authenticated)
+
+| Tool | Description |
+|------|-------------|
+| `okx_get_balance` | Get account balance |
+| `okx_get_positions` | Get positions |
+| `okx_set_leverage` | Set leverage |
+
+### Utility
+
+| Tool | Description |
+|------|-------------|
+| `okx_get_time` | Get server time |
+| `okx_health_check` | Check API health |
+
+---
+
+## Hyperliquid Agent
+
+Decentralized perpetual exchange on Arbitrum.
+
+### Market Data
+
+| Tool | Description |
+|------|-------------|
+| `hyperliquid_get_meta` | Get exchange metadata |
+| `hyperliquid_get_all_mids` | Get all mid prices |
+| `hyperliquid_get_l2_book` | Get order book |
+| `hyperliquid_get_candles` | Get candlestick data |
+| `hyperliquid_get_funding_history` | Get funding rate history |
+
+### Account
+
+| Tool | Description |
+|------|-------------|
+| `hyperliquid_get_user_state` | Get account state |
+| `hyperliquid_get_open_orders` | Get open orders |
+| `hyperliquid_get_user_fills` | Get trade history |
+| `hyperliquid_get_user_funding` | Get funding payments |
+| `hyperliquid_get_user_rate_limit` | Get rate limit status |
+
+### Trading (Wallet Signature Required)
+
+| Tool | Description |
+|------|-------------|
+| `hyperliquid_place_order` | Place new order |
+| `hyperliquid_cancel_order` | Cancel order |
+| `hyperliquid_update_leverage` | Update leverage |
+
+### Utility
+
+| Tool | Description |
+|------|-------------|
+| `hyperliquid_health_check` | Check API health |
+
+---
+
+## CoinMarketCap Agent
+
+Cryptocurrency market data and analytics.
+
+### Listings & Quotes
+
+| Tool | Description |
+|------|-------------|
+| `coinmarketcap_get_listings` | Get latest listings |
+| `coinmarketcap_get_quotes` | Get price quotes |
+| `coinmarketcap_get_quotes_historical` | Get historical quotes |
+| `coinmarketcap_get_info` | Get crypto metadata |
+| `coinmarketcap_get_map` | Get ID map |
+
+### Market Data
+
+| Tool | Description |
+|------|-------------|
+| `coinmarketcap_get_global_metrics` | Get global market metrics |
+| `coinmarketcap_get_trending` | Get trending cryptos |
+| `coinmarketcap_get_gainers_losers` | Get top movers |
+| `coinmarketcap_get_categories` | Get categories |
+| `coinmarketcap_get_category` | Get category details |
+
+### Exchange Data
+
+| Tool | Description |
+|------|-------------|
+| `coinmarketcap_get_exchange_listings` | Get exchange listings |
+| `coinmarketcap_get_exchange_quotes` | Get exchange quotes |
+| `coinmarketcap_get_exchange_info` | Get exchange info |
+
+### Utility
+
+| Tool | Description |
+|------|-------------|
+| `coinmarketcap_health_check` | Check API health |
+
+---
+
+## CoinGecko Agent
+
+Comprehensive cryptocurrency data platform.
+
+### Simple Prices
+
+| Tool | Description |
+|------|-------------|
+| `coingecko_get_price` | Get simple price |
+| `coingecko_get_token_price` | Get token price by contract |
+| `coingecko_get_supported_vs_currencies` | Get supported currencies |
+
+### Coins
+
+| Tool | Description |
+|------|-------------|
+| `coingecko_get_coins_list` | Get all coins list |
+| `coingecko_get_coins_markets` | Get coins with market data |
+| `coingecko_get_coin` | Get coin details |
+| `coingecko_get_coin_tickers` | Get coin tickers |
+| `coingecko_get_coin_history` | Get historical data |
+| `coingecko_get_coin_market_chart` | Get market chart |
+| `coingecko_get_coin_ohlc` | Get OHLC data |
+
+### Categories & Exchanges
+
+| Tool | Description |
+|------|-------------|
+| `coingecko_get_categories_list` | Get categories list |
+| `coingecko_get_categories` | Get categories with data |
+| `coingecko_get_exchanges` | Get exchanges list |
+| `coingecko_get_exchange` | Get exchange details |
+| `coingecko_get_exchange_tickers` | Get exchange tickers |
+
+### Global & Trending
+
+| Tool | Description |
+|------|-------------|
+| `coingecko_get_trending` | Get trending coins |
+| `coingecko_get_global` | Get global market data |
+| `coingecko_get_global_defi` | Get global DeFi data |
+
+### Utility
+
+| Tool | Description |
+|------|-------------|
+| `coingecko_ping` | Check API status |
+| `coingecko_health_check` | Check API health |
+
+---
+
+## BitPay Agent
+
+Cryptocurrency payment processing.
+
+### Invoices
+
+| Tool | Description |
+|------|-------------|
+| `bitpay_create_invoice` | Create payment invoice |
+| `bitpay_get_invoice` | Get invoice details |
+| `bitpay_get_invoices` | List invoices |
+
+### Payouts
+
+| Tool | Description |
+|------|-------------|
+| `bitpay_create_payout` | Create payout |
+| `bitpay_get_payout` | Get payout details |
+| `bitpay_get_payouts` | List payouts |
+| `bitpay_cancel_payout` | Cancel payout |
+
+### Bills
+
+| Tool | Description |
+|------|-------------|
+| `bitpay_create_bill` | Create bill |
+| `bitpay_get_bill` | Get bill details |
+| `bitpay_get_bills` | List bills |
+
+### Rates & Ledger
+
+| Tool | Description |
+|------|-------------|
+| `bitpay_get_rates` | Get exchange rates |
+| `bitpay_get_rate` | Get specific rate |
+| `bitpay_get_ledger` | Get ledger entries |
+| `bitpay_get_settlements` | Get settlements |
+| `bitpay_get_settlement` | Get settlement details |
+
+### Utility
+
+| Tool | Description |
+|------|-------------|
+| `bitpay_get_currencies` | Get supported currencies |
+| `bitpay_health_check` | Check API health |
+
+---
+
+## Kalshi Agent
+
+Regulated event contract exchange.
+
+### Markets
+
+| Tool | Description |
+|------|-------------|
+| `kalshi_get_markets` | List markets |
+| `kalshi_get_market` | Get market details |
+| `kalshi_get_market_orderbook` | Get orderbook |
+| `kalshi_get_market_history` | Get price history |
+
+### Events & Series
+
+| Tool | Description |
+|------|-------------|
+| `kalshi_get_events` | List events |
+| `kalshi_get_event` | Get event details |
+| `kalshi_get_series` | List series |
+
+### Trading (Authenticated)
+
+| Tool | Description |
+|------|-------------|
+| `kalshi_create_order` | Place order |
+| `kalshi_get_order` | Get order details |
+| `kalshi_get_orders` | List orders |
+| `kalshi_cancel_order` | Cancel order |
+| `kalshi_batch_create_orders` | Place multiple orders |
+| `kalshi_batch_cancel_orders` | Cancel multiple orders |
+
+### Account (Authenticated)
+
+| Tool | Description |
+|------|-------------|
+| `kalshi_get_positions` | Get all positions |
+| `kalshi_get_balance` | Get account balance |
+| `kalshi_get_fills` | Get trade fills |
+| `kalshi_get_settlements` | Get settlements |
+
+### Utility
+
+| Tool | Description |
+|------|-------------|
+| `kalshi_health_check` | Check API health |

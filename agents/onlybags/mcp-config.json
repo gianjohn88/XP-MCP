@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "onlybags": {
+      "command": "npx",
+      "args": ["tsx", "agents/onlybags/mcp-server/src/index.ts"],
+      "env": { "ONLYBAGS_API_KEY": "${ONLYBAGS_API_KEY}" }
+    }
+  }
+}

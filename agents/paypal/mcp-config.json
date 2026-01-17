@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "paypal": {
+      "command": "npx",
+      "args": ["tsx", "agents/paypal/mcp-server/src/index.ts"],
+      "env": { "PAYPAL_CLIENT_ID": "${PAYPAL_CLIENT_ID}", "PAYPAL_CLIENT_SECRET": "${PAYPAL_CLIENT_SECRET}", "PAYPAL_SANDBOX": "${PAYPAL_SANDBOX}" }
+    }
+  }
+}

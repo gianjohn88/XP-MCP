@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "reddit": {
+      "command": "npx",
+      "args": ["tsx", "agents/reddit/mcp-server/src/index.ts"],
+      "env": { "REDDIT_ACCESS_TOKEN": "${REDDIT_ACCESS_TOKEN}" }
+    }
+  }
+}

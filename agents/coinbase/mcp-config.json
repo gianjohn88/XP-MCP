@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "coinbase": {
+      "command": "npx",
+      "args": ["tsx", "agents/coinbase/mcp-server/src/index.ts"],
+      "env": {
+        "COINBASE_API_KEY": "${COINBASE_API_KEY}",
+        "COINBASE_API_SECRET": "${COINBASE_API_SECRET}",
+        "COINBASE_PASSPHRASE": "${COINBASE_PASSPHRASE}",
+        "COINBASE_SANDBOX": "false"
+      }
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "redis": {
+      "command": "npx",
+      "args": ["tsx", "agents/redis/mcp-server/src/index.ts"],
+      "env": { "REDIS_URL": "${REDIS_URL}" }
+    }
+  }
+}

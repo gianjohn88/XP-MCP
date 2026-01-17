@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "google-api": {
+      "command": "npx",
+      "args": ["tsx", "agents/google-api/mcp-server/src/index.ts"],
+      "env": { "GOOGLE_ACCESS_TOKEN": "${GOOGLE_ACCESS_TOKEN}" }
+    }
+  }
+}

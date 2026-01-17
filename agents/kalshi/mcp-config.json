@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "kalshi": {
+      "command": "npx",
+      "args": ["tsx", "agents/kalshi/mcp-server/src/index.ts"],
+      "env": {
+        "KALSHI_API_KEY_ID": "${KALSHI_API_KEY_ID}",
+        "KALSHI_PRIVATE_KEY": "${KALSHI_PRIVATE_KEY}",
+        "KALSHI_DEMO": "true"
+      }
+    }
+  }
+}

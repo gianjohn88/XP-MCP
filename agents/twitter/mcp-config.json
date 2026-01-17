@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "twitter": {
+      "command": "npx",
+      "args": ["tsx", "agents/twitter/mcp-server/src/index.ts"],
+      "env": { "TWITTER_BEARER_TOKEN": "${TWITTER_BEARER_TOKEN}" }
+    }
+  }
+}

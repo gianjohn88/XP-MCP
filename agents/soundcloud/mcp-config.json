@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "soundcloud": {
+      "command": "npx",
+      "args": ["tsx", "agents/soundcloud/mcp-server/src/index.ts"],
+      "env": { "SOUNDCLOUD_CLIENT_ID": "${SOUNDCLOUD_CLIENT_ID}" }
+    }
+  }
+}

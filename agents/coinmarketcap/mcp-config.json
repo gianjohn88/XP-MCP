@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "coinmarketcap": {
+      "command": "npx",
+      "args": ["tsx", "agents/coinmarketcap/mcp-server/src/index.ts"],
+      "env": {
+        "CMC_API_KEY": "${CMC_API_KEY}",
+        "CMC_SANDBOX": "false"
+      }
+    }
+  }
+}

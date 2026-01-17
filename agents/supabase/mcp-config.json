@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "supabase": {
+      "command": "npx",
+      "args": ["tsx", "agents/supabase/mcp-server/src/index.ts"],
+      "env": { "SUPABASE_PROJECT_REF": "${SUPABASE_PROJECT_REF}", "SUPABASE_API_KEY": "${SUPABASE_API_KEY}" }
+    }
+  }
+}

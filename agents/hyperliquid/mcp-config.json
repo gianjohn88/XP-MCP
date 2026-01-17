@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "hyperliquid": {
+      "command": "npx",
+      "args": ["tsx", "agents/hyperliquid/mcp-server/src/index.ts"],
+      "env": {
+        "HYPERLIQUID_WALLET_ADDRESS": "${HYPERLIQUID_WALLET_ADDRESS}",
+        "HYPERLIQUID_PRIVATE_KEY": "${HYPERLIQUID_PRIVATE_KEY}",
+        "HYPERLIQUID_TESTNET": "false"
+      }
+    }
+  }
+}

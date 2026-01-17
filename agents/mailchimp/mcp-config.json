@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "mailchimp": {
+      "command": "npx",
+      "args": ["tsx", "agents/mailchimp/mcp-server/src/index.ts"],
+      "env": { "MAILCHIMP_API_KEY": "${MAILCHIMP_API_KEY}" }
+    }
+  }
+}

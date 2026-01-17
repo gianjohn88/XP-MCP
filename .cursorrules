@@ -19,76 +19,43 @@ When working with any of these APIs/services, ALWAYS read the corresponding CLAU
 | Meteora, DLMM, concentrated liquidity | Meteora Agent | `agents/meteora/CLAUDE.md` |
 | Vanish, privacy trading, stealth swaps | Vanish Agent | `agents/vanish/CLAUDE.md` |
 | Sol Incinerator, burn tokens, reclaim SOL | Sol Incinerator Agent | `agents/sol-incinerator/CLAUDE.md` |
-| GitHub API, repos, issues, PRs | GitHub Agent | `agents/github/CLAUDE.md` (coming soon) |
-| Stripe, payments, subscriptions | Stripe Agent | `agents/stripe/CLAUDE.md` (coming soon) |
+| Binance, spot trading, market data | Binance Agent | `agents/binance/CLAUDE.md` |
+| Bybit, derivatives, perpetuals | Bybit Agent | `agents/bybit/CLAUDE.md` |
+| Coinbase, exchange trading | Coinbase Agent | `agents/coinbase/CLAUDE.md` |
+| OKX, unified trading, spot/derivatives | OKX Agent | `agents/okx/CLAUDE.md` |
+| Hyperliquid, decentralized perpetuals | Hyperliquid Agent | `agents/hyperliquid/CLAUDE.md` |
+| CoinMarketCap, crypto data, market cap | CoinMarketCap Agent | `agents/coinmarketcap/CLAUDE.md` |
+| CoinGecko, crypto prices, market data | CoinGecko Agent | `agents/coingecko/CLAUDE.md` |
+| BitPay, crypto payments, invoices | BitPay Agent | `agents/bitpay/CLAUDE.md` |
+| Kalshi, event contracts, prediction markets | Kalshi Agent | `agents/kalshi/CLAUDE.md` |
+| Lighter, DeFi trading | Lighter Agent | `agents/lighter/CLAUDE.md` |
+| OnlyBAGs, DeFi platform | OnlyBAGs Agent | `agents/onlybags/CLAUDE.md` |
+| Google Gemini, AI text generation | Gemini Agent | `agents/gemini/CLAUDE.md` |
+| X/Twitter, tweets, social media | Twitter Agent | `agents/twitter/CLAUDE.md` |
+| Reddit, posts, subreddits | Reddit Agent | `agents/reddit/CLAUDE.md` |
+| LinkedIn, professional networking | LinkedIn Agent | `agents/linkedin/CLAUDE.md` |
+| Discord, bots, messaging | Discord Agent | `agents/discord/CLAUDE.md` |
+| Slack, team messaging | Slack Agent | `agents/slack/CLAUDE.md` |
+| SoundCloud, audio streaming | SoundCloud Agent | `agents/soundcloud/CLAUDE.md` |
+| GitHub, repos, issues, PRs | GitHub Agent | `agents/github/CLAUDE.md` |
+| Supabase, database, auth, storage | Supabase Agent | `agents/supabase/CLAUDE.md` |
+| Redis, caching, data store | Redis Agent | `agents/redis/CLAUDE.md` |
+| Pinata, IPFS, Web3 storage | Pinata Agent | `agents/pinata/CLAUDE.md` |
+| Google API, Drive, Sheets, Docs | Google API Agent | `agents/google-api/CLAUDE.md` |
+| Google Calendar, events, scheduling | Google Calendar Agent | `agents/google-calendar/CLAUDE.md` |
+| Salesforce, CRM, SOQL | Salesforce Agent | `agents/salesforce/CLAUDE.md` |
+| PayPal, payments, payouts | PayPal Agent | `agents/paypal/CLAUDE.md` |
+| Stripe, payments, subscriptions | Stripe Agent | `agents/stripe/CLAUDE.md` |
+| Twilio, SMS, voice calls | Twilio Agent | `agents/twilio/CLAUDE.md` |
+| Mailchimp, email marketing | Mailchimp Agent | `agents/mailchimp/CLAUDE.md` |
 
 ## How to Use
 
-### If user asks about Polymarket:
-1. Read `agents/polymarket/CLAUDE.md` for complete API knowledge
-2. Use the MCP tools if available (`polymarket_get_markets`, etc.)
-3. Reference `agents/polymarket/examples/` for working code
-4. Check `agents/polymarket/errors.md` for error handling
-
-### If user asks about Solscan:
-1. Read `agents/solscan/CLAUDE.md` for complete API knowledge
-2. Use the MCP tools if available (`solscan_account_portfolio`, etc.)
-3. Reference `agents/solscan/examples/` for working code
-4. Check `agents/solscan/errors.md` for error handling
-
-### If user asks about Helius:
-1. Read `agents/helius/CLAUDE.md` for complete API knowledge
-2. Use the MCP tools if available (`helius_get_assets_by_owner`, etc.)
-3. Reference `agents/helius/examples/` for working code
-4. Check `agents/helius/errors.md` for error handling
-
-### If user asks about Privacy Cash:
-1. Read `agents/privacy-cash/CLAUDE.md` for complete API knowledge
-2. Use the MCP tools if available (`privacy_cash_deposit_sol`, etc.)
-3. Reference `agents/privacy-cash/examples/` for working code
-4. Check `agents/privacy-cash/errors.md` for error handling
-
-### If user asks about Jupiter or swapping tokens:
-1. Read `agents/jupiter/CLAUDE.md` for complete API knowledge
-2. Use the MCP tools if available (`jupiter_get_quote`, etc.)
-3. Reference `agents/jupiter/examples/` for working code
-4. Check `agents/jupiter/errors.md` for error handling
-
-### If user asks about DFlow or declarative/intent swaps:
-1. Read `agents/dflow/CLAUDE.md` for complete API knowledge
-2. Use the MCP tools if available (`dflow_get_quote`, `dflow_submit_intent`, etc.)
-3. Reference `agents/dflow/examples/` for working code
-4. Check `agents/dflow/errors.md` for error handling
-
-### If user asks about Raydium or AMM pools:
-1. Read `agents/raydium/CLAUDE.md` for complete API knowledge
-2. Use the MCP tools if available (`raydium_swap_quote_in`, `raydium_get_pools`, etc.)
-3. Reference `agents/raydium/examples/` for working code
-4. Check `agents/raydium/errors.md` for error handling
-
-### If user asks about Moonshot or bonding curves:
-1. Read `agents/moonshot/CLAUDE.md` for complete API knowledge
-2. Use the MCP tools if available (`moonshot_get_token`, `moonshot_buy`, etc.)
-3. Reference `agents/moonshot/examples/` for working code
-4. Check `agents/moonshot/errors.md` for error handling
-
-### If user asks about Meteora or DLMM:
-1. Read `agents/meteora/CLAUDE.md` for complete API knowledge
-2. Use the MCP tools if available (`meteora_get_all_pairs`, `meteora_get_position`, etc.)
-3. Reference `agents/meteora/examples/` for working code
-4. Check `agents/meteora/errors.md` for error handling
-
-### If user asks about Vanish or privacy trading:
-1. Read `agents/vanish/CLAUDE.md` for complete API knowledge
-2. Use the MCP tools if available (`vanish_create_trade`, `vanish_get_balances`, etc.)
-3. Reference `agents/vanish/examples/` for working code
-4. Check `agents/vanish/errors.md` for error handling
-
-### If user asks about Sol Incinerator or burning tokens:
-1. Read `agents/sol-incinerator/CLAUDE.md` for complete API knowledge
-2. Use the MCP tools if available (`incinerator_burn`, `incinerator_batch_close_all`, etc.)
-3. Reference `agents/sol-incinerator/examples/` for working code
-4. Check `agents/sol-incinerator/errors.md` for error handling
+### If user asks about any specialist API:
+1. Read the corresponding `agents/{agent}/CLAUDE.md` for complete API knowledge
+2. Use the MCP tools if available
+3. Reference `agents/{agent}/examples/` for working code
+4. Check `agents/{agent}/errors.md` for error handling
 
 ### If user wants to build something with a specialist API:
 1. First identify which specialist applies
@@ -112,129 +79,162 @@ When the MCP server is connected, these tools are available:
 **Solscan (60+ tools):**
 - `solscan_account_portfolio` - Get wallet portfolio
 - `solscan_account_transfer` - Get transfer history
-- `solscan_account_defi_activities` - Get DeFi activities
 - `solscan_token_meta` - Get token metadata
-- `solscan_token_price` - Get token price
-- `solscan_token_trending` - Get trending tokens
-- `solscan_transaction_decoded` - Get decoded transaction
-- `solscan_public_*` - Public API tools (no auth required)
 - ... and 50+ more
 
 **Helius (30+ tools):**
 - `helius_get_asset` - Get asset by ID
 - `helius_get_assets_by_owner` - Get all assets for wallet
-- `helius_get_assets_by_group` - Get collection NFTs
-- `helius_search_assets` - Search with filters
 - `helius_parse_transactions` - Parse to human-readable
-- `helius_get_parsed_transaction_history` - Get parsed history
-- `helius_create_webhook` - Create event subscription
-- `helius_get_priority_fee_estimate` - Get priority fees
 - ... and 22 more
-
-**Privacy Cash (10 tools):**
-- `privacy_cash_deposit_sol` - Deposit SOL to privacy layer
-- `privacy_cash_withdraw_sol` - Withdraw SOL privately
-- `privacy_cash_get_private_balance_sol` - Get private SOL balance
-- `privacy_cash_deposit_spl` - Deposit SPL tokens (USDC, USDT)
-- `privacy_cash_withdraw_spl` - Withdraw SPL tokens
-- `privacy_cash_get_private_balance_spl` - Get private token balance
-- `privacy_cash_get_supported_tokens` - List supported tokens
-- `privacy_cash_get_relayer_status` - Check relayer status
-- `privacy_cash_estimate_fees` - Estimate transaction fees
-- `privacy_cash_health_check` - Check service health
 
 **Jupiter (12 tools):**
 - `jupiter_get_quote` - Get swap quote with best route
 - `jupiter_get_swap_transaction` - Get transaction to sign
-- `jupiter_get_swap_instructions` - Get instructions for custom tx
 - `jupiter_get_price` - Get token price in USD
-- `jupiter_get_prices` - Get multiple token prices
-- `jupiter_get_token_list` - Get verified token list
-- `jupiter_search_tokens` - Search tokens by name/symbol
-- `jupiter_get_token` - Get token info by mint
-- `jupiter_get_tradable_mints` - Get tradable token list
-- `jupiter_get_indexed_route_map` - Get available routes
-- `jupiter_health_check` - Check API health
 
 **DFlow (10 tools):**
 - `dflow_get_quote` - Get imperative swap quote
-- `dflow_get_swap_transaction` - Get swap transaction
-- `dflow_get_swap_instructions` - Get swap instructions
-- `dflow_get_order` - Get quote + transaction (unified)
-- `dflow_get_order_status` - Check async order status
 - `dflow_submit_intent` - Submit declarative swap intent
-- `dflow_get_intent_status` - Check intent status
-- `dflow_get_tokens` - Get supported tokens
-- `dflow_get_venues` - Get available DEXes
-- `dflow_health_check` - Check API health
 
 **Raydium (14 tools):**
 - `raydium_swap_quote_in` - Get quote for exact input
-- `raydium_swap_quote_out` - Get quote for exact output
 - `raydium_swap_transaction` - Build swap transaction
-- `raydium_get_priority_fee` - Get recommended priority fee
-- `raydium_get_pools` - List all pools
-- `raydium_get_pool_by_id` - Get pool details
-- `raydium_get_pool_by_mints` - Find pool by token pair
-- `raydium_get_clmm_pools` - Get CLMM pools
-- `raydium_get_amm_pools` - Get AMM v4 pools
-- `raydium_get_cpmm_pools` - Get CPMM pools
-- `raydium_get_token_list` - Get all tokens
-- `raydium_get_token_info` - Get token metadata
-- `raydium_get_token_price` - Get token prices
-- `raydium_health_check` - Check API health
 
 **Moonshot (10 tools):**
 - `moonshot_get_token` - Get token info and curve position
-- `moonshot_get_price` - Get current price and market cap
-- `moonshot_get_curve_position` - Get position on bonding curve
-- `moonshot_get_quote` - Get quote for buy/sell
 - `moonshot_buy` - Buy tokens on curve
-- `moonshot_sell` - Sell tokens on curve
-- `moonshot_prepare_mint` - Prepare mint transaction
-- `moonshot_submit_mint` - Submit mint transaction
-- `moonshot_calculate_collateral` - Calculate SOL needed
-- `moonshot_health_check` - Check API health
 
 **Meteora (13 tools):**
-- `meteora_get_protocol_metrics` - Get protocol-wide metrics
 - `meteora_get_all_pairs` - Get all DLMM pairs
-- `meteora_get_pairs_by_group` - Get pairs by category
-- `meteora_get_pair` - Get specific pair details
-- `meteora_get_pair_fee_history` - Get fee history
-- `meteora_get_pair_volume` - Get volume history
-- `meteora_get_pair_tvl` - Get TVL history
-- `meteora_get_swap_history` - Get swap history
 - `meteora_get_position` - Get position details
-- `meteora_get_position_fees` - Get claimable fees
-- `meteora_get_position_rewards` - Get claimable rewards
-- `meteora_get_wallet_earnings` - Get wallet earnings
-- `meteora_health_check` - Check API health
 
 **Vanish (11 tools):**
-- `vanish_get_deposit_address` - Get deposit address
-- `vanish_commit_deposit` - Commit deposit
-- `vanish_get_one_time_wallet` - Get one-time wallet
 - `vanish_create_trade` - Create shielded trade
-- `vanish_commit_trade` - Commit trade
-- `vanish_create_withdrawal` - Create withdrawal
-- `vanish_commit_withdrawal` - Commit withdrawal
 - `vanish_get_balances` - Get shielded balances
-- `vanish_get_positions` - Get token positions
-- `vanish_get_trade_history` - Get trade history
-- `vanish_health_check` - Check API health
 
 **Sol Incinerator (10 tools):**
-- `incinerator_status` - Check API status
 - `incinerator_burn` - Burn token or NFT
-- `incinerator_burn_preview` - Preview burn operation
-- `incinerator_burn_instructions` - Get burn instructions
-- `incinerator_close` - Close empty account
-- `incinerator_close_instructions` - Get close instructions
 - `incinerator_batch_close_all` - Close all empty accounts
-- `incinerator_batch_close_all_preview` - Preview batch close
-- `incinerator_batch_close_all_instructions` - Get batch instructions
-- `incinerator_health_check` - Check API health
+
+**Binance (20+ tools):**
+- `binance_get_ticker` - Get ticker price
+- `binance_create_order` - Place order (auth required)
+
+**Bybit (20+ tools):**
+- `bybit_get_tickers` - Get ticker info
+- `bybit_create_order` - Place order (auth required)
+
+**Coinbase (20+ tools):**
+- `coinbase_get_products` - Get trading pairs
+- `coinbase_create_order` - Place order (auth required)
+
+**OKX (20+ tools):**
+- `okx_get_ticker` - Get ticker
+- `okx_create_order` - Place order (auth required)
+
+**Hyperliquid (15+ tools):**
+- `hyperliquid_get_all_mids` - Get all mid prices
+- `hyperliquid_get_user_state` - Get account state
+
+**CoinMarketCap (15+ tools):**
+- `coinmarketcap_get_listings` - Get latest listings
+- `coinmarketcap_get_quotes` - Get price quotes
+
+**CoinGecko (20+ tools):**
+- `coingecko_get_price` - Get simple price
+- `coingecko_get_coins_markets` - Get coins with market data
+
+**BitPay (15+ tools):**
+- `bitpay_create_invoice` - Create payment invoice
+- `bitpay_get_rates` - Get exchange rates
+
+**Kalshi (18+ tools):**
+- `kalshi_get_markets` - List markets
+- `kalshi_create_order` - Place order (auth required)
+
+**Lighter (10+ tools):**
+- `lighter_get_markets` - Get markets
+- `lighter_create_order` - Place order
+
+**OnlyBAGs (10+ tools):**
+- `onlybags_get_leaderboard` - Get leaderboard
+- `onlybags_get_user_stats` - Get user stats
+
+**Gemini (10+ tools):**
+- `gemini_generate_text` - Generate text
+- `gemini_chat` - Chat completion
+- `gemini_embed` - Generate embeddings
+
+**Twitter (15+ tools):**
+- `twitter_search_tweets` - Search tweets
+- `twitter_get_user` - Get user info
+- `twitter_post_tweet` - Post tweet (auth required)
+
+**Reddit (10+ tools):**
+- `reddit_get_posts` - Get subreddit posts
+- `reddit_get_comments` - Get post comments
+
+**LinkedIn (5+ tools):**
+- `linkedin_get_profile` - Get user profile
+- `linkedin_get_connections` - Get connections
+
+**Discord (15+ tools):**
+- `discord_send_message` - Send message
+- `discord_get_guild` - Get guild info
+
+**Slack (10+ tools):**
+- `slack_post_message` - Post message
+- `slack_list_channels` - List channels
+
+**SoundCloud (5+ tools):**
+- `soundcloud_search_tracks` - Search tracks
+- `soundcloud_get_user` - Get user profile
+
+**GitHub (10+ tools):**
+- `github_get_repo` - Get repository info
+- `github_create_issue` - Create issue
+- `github_get_pull_requests` - Get PRs
+
+**Supabase (10+ tools):**
+- `supabase_query` - Query database
+- `supabase_insert` - Insert records
+
+**Redis (10+ tools):**
+- `redis_get` - Get value
+- `redis_set` - Set value
+
+**Pinata (5+ tools):**
+- `pinata_pin_json` - Pin JSON to IPFS
+- `pinata_list_pins` - List pins
+
+**Google API (10+ tools):**
+- `google_drive_list` - List Drive files
+- `google_sheets_get` - Get spreadsheet data
+
+**Google Calendar (10+ tools):**
+- `gcal_list_events` - List events
+- `gcal_create_event` - Create event
+
+**Salesforce (10+ tools):**
+- `sf_query` - Execute SOQL
+- `sf_create_record` - Create record
+
+**PayPal (10+ tools):**
+- `paypal_create_order` - Create order
+- `paypal_create_payout` - Send payout
+
+**Stripe (10+ tools):**
+- `stripe_create_payment_intent` - Create payment
+- `stripe_create_customer` - Create customer
+
+**Twilio (10+ tools):**
+- `twilio_send_sms` - Send SMS
+- `twilio_make_call` - Make call
+
+**Mailchimp (10+ tools):**
+- `mailchimp_add_member` - Add subscriber
+- `mailchimp_create_campaign` - Create campaign
 
 ## Key Rules
 

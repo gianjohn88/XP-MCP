@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "bitpay": {
+      "command": "npx",
+      "args": ["tsx", "agents/bitpay/mcp-server/src/index.ts"],
+      "env": {
+        "BITPAY_API_TOKEN": "${BITPAY_API_TOKEN}",
+        "BITPAY_TESTNET": "true"
+      }
+    }
+  }
+}

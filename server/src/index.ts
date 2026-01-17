@@ -6,6 +6,7 @@ import path from 'path';
 import fs from 'fs';
 import { fileURLToPath } from 'url';
 import { apiClients, executeAgentTool, getImplementedAgents, getAgentTools } from './api-clients.js';
+import mcpRouter, { setAgentData } from './mcp-sse.js';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -58,6 +59,12 @@ function loadAgents() {
 }
 
 loadAgents();
+
+// Initialize MCP SSE router with agent data
+setAgentData(agentDocs, agentTools, AGENTS_DIR);
+
+// Mount MCP router
+app.use('/mcp', mcpRouter);
 
 // Middleware: API key auth + rate limiting
 async function authenticate(req: express.Request, res: express.Response, next: express.NextFunction) {
@@ -355,6 +362,7 @@ app.get('/openapi.json', (req, res) => {
 
 const PORT = process.env.PORT || 3000;
 app.listen(PORT, () => {
-  console.log(`API server running on port ${PORT}`);
+  console.log(`XP.WTF API server running on port ${PORT}`);
   console.log(`Agents loaded: ${Object.keys(agentDocs).length}`);
+  console.log(`MCP SSE endpoints: /mcp/{agent}/sse`);
 });

@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "xp-mcp": {
+      "command": "curl",
+      "args": ["-s", "https://xp.wtf/agents/polymarket/context"],
+      "description": "XP-MCP Polymarket Agent - Verified API documentation"
+    }
+  }
+}

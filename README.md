@@ -2,6 +2,33 @@
 
 A library of 40+ specialized AI agents with deep API knowledge and MCP integration.
 
+## Why This Exists
+
+AI assistants hallucinate API endpoints, field names, and authentication patterns. They guess at how APIs work and get it wrong.
+
+This project solves that by giving Claude (or any LLM) verified, complete API documentation as context. Each agent contains:
+
+- Exact endpoints with request/response schemas
+- Working code examples tested against real APIs
+- Authentication patterns and error handling
+- MCP tools for live API access
+
+## How It Works
+
+When you ask Claude about an API, it reads the agent's `CLAUDE.md` file which contains everything it needs to give accurate answers. No hallucination because the information is right there.
+
+The MCP server lets Claude actually call the API, not just talk about it.
+
+## Use Cases
+
+**Building integrations** - Ask Claude to write code that uses Stripe, GitHub, or any supported API. It will use the correct endpoints and schemas.
+
+**Debugging API issues** - Claude can reference the error documentation to diagnose problems with real context.
+
+**Learning APIs** - Get accurate explanations of how an API works, with working examples you can run.
+
+**Automation** - Connect the MCP server and let Claude execute API calls directly.
+
 ## Agents
 
 ### Solana
@@ -86,7 +113,7 @@ Add to `.cursor/mcp.json`:
 
 ```
 agents/{name}/
-├── CLAUDE.md           # API docs for AI
+├── CLAUDE.md           # API docs for AI context
 ├── README.md           # Usage
 ├── errors.md           # Error reference
 ├── mcp-config.json     # Config

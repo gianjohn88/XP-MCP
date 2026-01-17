@@ -18,28 +18,13 @@ No hallucinations. Verified documentation. Production-ready.
 
 ---
 
-## Quick Start
+## The Problem
 
-Add to your `.cursor/mcp.json`:
-
-```json
-{
-  "mcpServers": {
-    "xp-binance": {
-      "url": "https://xp.wtf/mcp/binance/sse"
-    },
-    "xp-polymarket": {
-      "url": "https://xp.wtf/mcp/polymarket/sse"
-    },
-    "xp-solscan": {
-      "url": "https://xp.wtf/mcp/solscan/sse"
-    },
-    "xp-jupiter": {
-      "url": "https://xp.wtf/mcp/jupiter/sse"
-    }
-  }
-}
-```
+| Without XP-MCP | With XP-MCP |
+|:---------------|:------------|
+| LLM guesses endpoints | LLM gets verified docs |
+| Hallucinated parameters | Accurate schemas |
+| Broken code | Working code |
 
 ---
 
@@ -83,6 +68,31 @@ graph TB
 
 ---
 
+## Quick Start
+
+Add to your `.cursor/mcp.json`:
+
+```json
+{
+  "mcpServers": {
+    "xp-binance": {
+      "url": "https://xp.wtf/mcp/binance/sse"
+    },
+    "xp-polymarket": {
+      "url": "https://xp.wtf/mcp/polymarket/sse"
+    },
+    "xp-solscan": {
+      "url": "https://xp.wtf/mcp/solscan/sse"
+    },
+    "xp-jupiter": {
+      "url": "https://xp.wtf/mcp/jupiter/sse"
+    }
+  }
+}
+```
+
+---
+
 ## How It Works
 
 ```mermaid
@@ -106,16 +116,6 @@ sequenceDiagram
     Agent-->>XP: Formatted result
     XP-->>You: Data
 ```
-
----
-
-## The Problem
-
-| Without XP-MCP | With XP-MCP |
-|:---------------|:------------|
-| LLM guesses endpoints | LLM gets verified docs |
-| Hallucinated parameters | Accurate schemas |
-| Broken code | Working code |
 
 ---
 

@@ -1,6 +1,6 @@
 # Agent Specialists
 
-A library of 40+ specialized AI agents with deep API knowledge and MCP integration.
+A library of 40 specialized AI agents with deep API knowledge and MCP integration. Production-ready HTTP API included.
 
 ## Why This Exists
 
@@ -18,6 +18,33 @@ This project solves that by giving Claude (or any LLM) verified, complete API do
 When you ask Claude about an API, it reads the agent's `CLAUDE.md` file which contains everything it needs to give accurate answers. No hallucination because the information is right there.
 
 The MCP server lets Claude actually call the API, not just talk about it.
+
+## Production API
+
+The `server/` directory contains a production HTTP API that exposes all 40 agents:
+
+```bash
+# Health check
+curl http://your-server:3000/health
+
+# List agents
+curl http://your-server:3000/agents
+
+# Get agent context (for Claude injection)
+curl http://your-server:3000/agents/binance/context
+
+# Execute tool
+curl -X POST http://your-server:3000/v1/binance/get_ticker_price \
+  -H "x-api-key: your-key" \
+  -H "Content-Type: application/json" \
+  -d '{"symbol":"BTCUSDT"}'
+```
+
+Features:
+- Rate limiting via Redis
+- API key authentication
+- All 40 agents with live API execution
+- Auto-restart on failure
 
 ## Use Cases
 
@@ -93,7 +120,7 @@ The MCP server lets Claude actually call the API, not just talk about it.
 - **twilio** - SMS, voice
 - **mailchimp** - Email marketing
 
-## Usage
+## Local MCP Usage
 
 Add to `.cursor/mcp.json`:
 
@@ -109,6 +136,16 @@ Add to `.cursor/mcp.json`:
 }
 ```
 
+## Deployment
+
+```bash
+cd server
+npm install
+export REDIS_URL=redis://...
+export ADMIN_KEY=your-admin-key
+npx tsx src/index.ts
+```
+
 ## Structure
 
 ```
@@ -119,6 +156,11 @@ agents/{name}/
 ├── mcp-config.json     # Config
 ├── examples/           # Code examples
 └── mcp-server/src/     # MCP server
+
+server/
+├── src/index.ts        # HTTP API server
+├── src/api-clients.ts  # Direct API implementations
+└── package.json
 ```
 
 ## License

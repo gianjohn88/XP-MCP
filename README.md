@@ -1,112 +1,74 @@
-# 🤖 Agent Specialists
+# Agent Specialists
 
-**A comprehensive library of 40+ specialized AI agents with deep API knowledge and MCP integration.**
+A library of 40+ specialized AI agents with deep API knowledge and MCP integration.
 
-Stop AI hallucinations. Every endpoint, field, and authentication pattern is documented and verified.
+## Agents
 
----
+### Solana
+- **solscan** - Blockchain explorer, wallet tracking
+- **helius** - RPC, DAS, webhooks, NFTs
+- **jupiter** - DEX aggregator, token swaps
+- **raydium** - AMM, liquidity pools
+- **meteora** - DLMM, concentrated liquidity
+- **moonshot** - Bonding curves, token launches
+- **dflow** - Imperative/declarative swaps
+- **privacy-cash** - Private transactions
+- **vanish** - Privacy trading, stealth swaps
+- **sol-incinerator** - Burn tokens, reclaim SOL
 
-## 📦 Available Agents
+### Prediction Markets
+- **polymarket** - CLOB, Gamma, Data APIs
+- **kalshi** - Event contracts
 
-### 🔗 Solana Ecosystem
-| Agent | Description |
-|-------|-------------|
-| [Solscan](./agents/solscan/) | Blockchain explorer, wallet tracking |
-| [Helius](./agents/helius/) | RPC, DAS, webhooks, NFTs |
-| [Jupiter](./agents/jupiter/) | DEX aggregator, token swaps |
-| [Raydium](./agents/raydium/) | AMM, liquidity pools |
-| [Meteora](./agents/meteora/) | DLMM, concentrated liquidity |
-| [Moonshot](./agents/moonshot/) | Bonding curves, token launches |
-| [DFlow](./agents/dflow/) | Imperative/declarative swaps |
-| [Privacy Cash](./agents/privacy-cash/) | Private transactions |
-| [Vanish](./agents/vanish/) | Privacy trading, stealth swaps |
-| [Sol Incinerator](./agents/sol-incinerator/) | Burn tokens, reclaim SOL |
+### Exchanges
+- **binance** - Spot trading, market data
+- **bybit** - Derivatives, perpetuals
+- **coinbase** - Exchange trading
+- **okx** - Unified trading
+- **hyperliquid** - Decentralized perpetuals
 
-### 📊 Prediction Markets
-| Agent | Description |
-|-------|-------------|
-| [Polymarket](./agents/polymarket/) | CLOB, Gamma, Data APIs |
-| [Kalshi](./agents/kalshi/) | Event contracts, regulated exchange |
+### Crypto Data
+- **coinmarketcap** - Market cap, listings
+- **coingecko** - Prices, market data
 
-### 💹 Centralized Exchanges
-| Agent | Description |
-|-------|-------------|
-| [Binance](./agents/binance/) | Spot trading, market data |
-| [Bybit](./agents/bybit/) | Derivatives, perpetuals |
-| [Coinbase](./agents/coinbase/) | Exchange trading |
-| [OKX](./agents/okx/) | Unified trading (spot/derivatives) |
-| [Hyperliquid](./agents/hyperliquid/) | Decentralized perpetuals |
+### DeFi
+- **lighter** - DeFi trading
+- **onlybags** - DeFi platform
 
-### 📈 Crypto Data & Analytics
-| Agent | Description |
-|-------|-------------|
-| [CoinMarketCap](./agents/coinmarketcap/) | Market cap, listings, quotes |
-| [CoinGecko](./agents/coingecko/) | Crypto prices, market data |
+### Payments
+- **bitpay** - Crypto payments
+- **paypal** - Online payments
+- **stripe** - Payment processing
 
-### 🏦 DeFi & Trading
-| Agent | Description |
-|-------|-------------|
-| [Lighter](./agents/lighter/) | DeFi trading platform |
-| [OnlyBAGs](./agents/onlybags/) | DeFi platform |
+### AI
+- **gemini** - Google Gemini API
 
-### 💳 Payments
-| Agent | Description |
-|-------|-------------|
-| [BitPay](./agents/bitpay/) | Crypto payment processing |
-| [PayPal](./agents/paypal/) | Online payments, payouts |
-| [Stripe](./agents/stripe/) | Payment processing, subscriptions |
+### Social
+- **twitter** - X/Twitter API
+- **reddit** - Posts, comments
+- **linkedin** - Professional networking
+- **discord** - Bots, messaging
+- **slack** - Team collaboration
+- **soundcloud** - Audio streaming
 
-### 🤖 Artificial Intelligence
-| Agent | Description |
-|-------|-------------|
-| [Google Gemini](./agents/gemini/) | Text generation, chat, embeddings |
+### Development
+- **github** - Repos, issues, PRs
+- **supabase** - Database, auth, storage
+- **redis** - Caching
+- **pinata** - IPFS storage
 
-### 💬 Social Media & Communication
-| Agent | Description |
-|-------|-------------|
-| [Twitter/X](./agents/twitter/) | Tweets, users, DMs |
-| [Reddit](./agents/reddit/) | Posts, comments, subreddits |
-| [LinkedIn](./agents/linkedin/) | Professional networking |
-| [Discord](./agents/discord/) | Bots, messaging, guilds |
-| [Slack](./agents/slack/) | Team collaboration |
-| [SoundCloud](./agents/soundcloud/) | Audio streaming |
+### Cloud
+- **google-api** - Drive, Sheets, Docs
+- **google-calendar** - Calendar management
+- **salesforce** - CRM, SOQL
 
-### 🛠️ Development & Infrastructure
-| Agent | Description |
-|-------|-------------|
-| [GitHub](./agents/github/) | Repos, issues, PRs |
-| [Supabase](./agents/supabase/) | Database, auth, storage |
-| [Redis](./agents/redis/) | Caching, data store |
-| [Pinata](./agents/pinata/) | IPFS, Web3 storage |
+### Communication
+- **twilio** - SMS, voice
+- **mailchimp** - Email marketing
 
-### ☁️ Cloud & Productivity
-| Agent | Description |
-|-------|-------------|
-| [Google API](./agents/google-api/) | Drive, Sheets, Docs |
-| [Google Calendar](./agents/google-calendar/) | Calendar management |
-| [Salesforce](./agents/salesforce/) | CRM, SOQL queries |
+## Usage
 
-### 📧 Communication & Marketing
-| Agent | Description |
-|-------|-------------|
-| [Twilio](./agents/twilio/) | SMS, voice calls |
-| [Mailchimp](./agents/mailchimp/) | Email marketing |
-
----
-
-## 🚀 Quick Start
-
-### 1. Clone & Install
-
-```bash
-git clone https://github.com/samtoast52-cyber/xptech.git
-cd xptech
-npm install
-```
-
-### 2. Add an Agent to Cursor
-
-Edit `.cursor/mcp.json`:
+Add to `.cursor/mcp.json`:
 
 ```json
 {
@@ -120,68 +82,18 @@ Edit `.cursor/mcp.json`:
 }
 ```
 
-### 3. Use the Agent
-
-```
-User: Create an issue on my repo
-
-Agent: [Uses github_create_issue tool]
-       Created issue #42: "Bug fix needed"
-```
-
----
-
-## 🏗️ Agent Structure
+## Structure
 
 ```
 agents/{name}/
-├── CLAUDE.md           # API documentation for AI
-├── README.md           # Usage docs
+├── CLAUDE.md           # API docs for AI
+├── README.md           # Usage
 ├── errors.md           # Error reference
-├── mcp-config.json     # MCP configuration
-├── examples/           # Working code examples
-└── mcp-server/         # MCP server implementation
-    └── src/
-        ├── clients/    # API clients
-        ├── tools/      # MCP tools
-        └── index.ts    # Entry point
+├── mcp-config.json     # Config
+├── examples/           # Code examples
+└── mcp-server/src/     # MCP server
 ```
 
----
-
-## 🔧 Tool Naming Convention
-
-```
-{agent}_get_{resources}     # List/search
-{agent}_get_{resource}      # Get single
-{agent}_create_{resource}   # Create
-{agent}_update_{resource}   # Update
-{agent}_delete_{resource}   # Delete
-{agent}_health_check        # API health
-```
-
----
-
-## 📝 Creating a New Agent
-
-```bash
-npm run new-agent -- --name myapi --description "My API integration"
-```
-
-Or manually copy `templates/agent-template/` and customize.
-
----
-
-## 🎯 Design Principles
-
-- **No Hallucination** - Every endpoint documented
-- **Working Examples** - Tested against real APIs
-- **Error Handling** - Common errors with solutions
-- **Live Access** - MCP servers for real-time API access
-- **Self-Contained** - Each agent works independently
-
----
-
-## 📄 License
+## License
 
 MIT
